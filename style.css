@@ -15,7 +15,7 @@
   --accent:#4fc2a4; --accent-soft:#16302a; --warn:#ef8a68; --warn-soft:#3a221a; color-scheme:dark; }
 
 *{box-sizing:border-box}
-body{background:var(--bg);color:var(--fg);font-family:var(--body);font-size:15px;line-height:1.55;
+body{background:var(--bg);color:var(--fg);font-family:var(--body);font-size:15.5px;line-height:1.55;
   padding-left:max(16px, env(safe-area-inset-left, 0px));padding-right:max(16px, env(safe-area-inset-right, 0px));padding-block:0 64px}
 .wrap{max-width:1120px;margin:0 auto;display:grid;grid-template-columns:220px minmax(0,1fr);gap:48px}
 @media (max-width:860px){.wrap{grid-template-columns:minmax(0,1fr);gap:0}.toc{display:none}}
@@ -333,7 +333,7 @@ details.paso[open]{box-shadow:none}
 mjx-container[display="true"]{max-width:100%;overflow-x:auto;overflow-y:hidden}
 
 /* ===== Más espaciado y más visual (capa final) ===== */
-body{line-height:1.6;font-size:15.5px}
+body{line-height:1.6;font-size:16px}
 main{gap:44px}
 .sec{padding:14px 40px 40px}
 .sec>p,.sec .inner>p,.box p{margin:0 0 14px}
@@ -372,7 +372,7 @@ details.paso>summary{padding:12px 16px}
 details.paso .inner{padding:8px 20px 14px}
 .pasos-t{margin:18px 0 8px}
 @media (max-width:860px){
-  body{font-size:15px}
+  body{font-size:15.5px}
   main{gap:28px}
   .sec{padding:8px 18px 26px}
   h3{font-size:19px;margin:40px 0 12px}
