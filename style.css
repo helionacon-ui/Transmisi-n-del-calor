@@ -28,6 +28,7 @@ h2{font-family:var(--display);font-weight:700;font-size:26px;line-height:1.2;mar
 h3{font-family:var(--display);font-weight:500;font-size:20px;margin:32px 0 8px;text-wrap:balance}
 h4{font-size:13px;font-family:var(--mono);text-transform:uppercase;letter-spacing:.07em;color:var(--muted);margin:24px 0 6px;font-weight:500}
 p,li{max-width:80ch}
+p,li,figcaption,dd,.inner>p{text-align:justify;hyphens:auto;-webkit-hyphens:auto}
 main{min-width:0}
 .toc{position:sticky;top:env(safe-area-inset-top,0px);align-self:start;padding-top:8px;max-height:100vh;overflow:auto}
 .toc a{display:block;color:var(--muted);text-decoration:none;font-size:14px;padding:4px 0 4px 10px;border-left:2px solid var(--line)}
