@@ -162,6 +162,7 @@ details.fold>.fold-in{padding:0 16px 14px}
 <a href="tema-11.html" style="--tc:var(--c4)">T11 Intercambiadores de calor</a>
 <div class="grp">Ver y repasar</div>
 <a href="reels.html" style="--tc:var(--c3)">▶ Reels de 30 s</a>
+<a href="lecciones.html" style="--tc:var(--c3)">▶ Lecciones con preguntas</a>
 <a href="formulario.html" style="--tc:var(--c8)">Formulario</a>
 <div class="grp">Practicar</div>
 <a href="cuestiones.html" style="--tc:var(--c8)">Cuestiones de teoría respondidas</a>
@@ -174,7 +175,7 @@ details.fold>.fold-in{padding:0 16px 14px}
 <main>
 <section class="sec tema" style="--tc:var(--c0);--tcs:var(--c0s)">
 <div class="sh"><span aria-hidden="true" class="badge">▶</span><div class="shx"><p class="kick">Ver y repasar</p><h2 id="reels-t">Reels de 30 s</h2></div></div>
-<p class="obj"><b>Cómo funcionan</b>Un vídeo corto por cada subapartado de la teoría. Se reproducen solos al llegar a ellos; toca para pausar.</p>
+<p class="obj"><b>Cómo funcionan</b>Un vídeo corto por cada subapartado de la teoría. Se reproducen solos al llegar a ellos; toca para pausar. <a href="lecciones.html">Lecciones largas con preguntas →</a></p>
 <div class="reel-chips" id="reels-f" role="group" aria-label="Filtrar por tema"></div>
 <div class="reels" id="reels"></div>
 </section>
@@ -187,6 +188,7 @@ details.fold>.fold-in{padding:0 16px 14px}
 <script id="fold-js">(function(){function op(){var h=location.hash.slice(1);if(!h)return;var el=document.getElementById(h);if(!el)return;var d=el.closest?el.closest('details'):null;while(d){d.open=true;d=d.parentElement&&d.parentElement.closest?d.parentElement.closest('details'):null;}if(el.tagName==='DETAILS')el.open=true;}
 addEventListener('hashchange',op);if(document.readyState!=='loading')op();else addEventListener('DOMContentLoaded',op);
 document.addEventListener('click',function(e){var a=e.target.closest&&e.target.closest('a[href^="#"]');if(a)setTimeout(op,0);});})();</script><script src="reels-data.js?v=1"></script>
-<script src="reels.js?v=7"></script>
+<script src="lecciones-auto.js?v=1"></script>
+<script src="reels.js?v=8"></script>
 </body>
 </html>
