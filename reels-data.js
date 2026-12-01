@@ -16,6 +16,14 @@ window.REELS = [
 "say": "En un minuto, lo esencial de los tres mecanismos y el balance de energía. Objetivo: distinguir conducción, convección y radiación, saber con qué ley se calcula cada uno y plantear un balance de energía con los tres a la vez."
 },
 {
+"t": "img",
+"src": "reels-img/t1-1.webp",
+"head": "Míralo en la figura",
+"d": 9,
+"cap": "Cambia las temperaturas y el coeficiente h: compara los tres flujos de calor.",
+"say": "Mira esta figura del tema. Cambia las temperaturas y el coeficiente h: compara los tres flujos de calor."
+},
+{
 "t": "steps",
 "head": "Paso a paso",
 "items": [
@@ -56,16 +64,22 @@ window.REELS = [
 "say": "Vamos con tres formas de mover calor, tres leyes. El calor pasa de caliente a frío por tres mecanismos distintos y cada uno tiene su ley: conducción (por el material, sin que este se mueva): Fourier, ′q=-kdT/dx; convección (con el movimiento de un fluido): Newton, ′Q=hA(T_{s}-T_{∞}); radiación (ondas electromagnéticas, sin necesidad de medio): Stefan-Boltzmann, ′Q=εσ A(T_{s}^{4}-T_{alr}^{4}). Todas tienen la misma forma «diferencia de temperatura partida por una resistencia», y por eso en el tema 3 se tratan como resistencias eléctricas."
 },
 {
-"t": "steps",
-"head": "En pocas ideas",
+"t": "mapa",
+"head": "Tres formas de mover calor…",
 "items": [
-"El calor pasa de caliente a frío por tres mecanismos distintos y cada uno tiene su ley…",
-"Todas tienen la misma forma «diferencia de temperatura partida por una resistencia», y por eso…",
-"Atención: h no es una propiedad del material : depende de la geometría, del fluido y de la…"
+"El calor pasa de caliente a frío por tres mecanismos distintos y cada uno tiene…",
+"Todas tienen la misma forma «diferencia de temperatura partida por una…",
+"Atención: h no es una propiedad del material : depende de la geometría, del…"
 ],
 "d": 11,
 "cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
-"say": "La primera idea es esta: el calor pasa de caliente a frío por tres mecanismos distintos y cada uno tiene su ley: conducción (por el material, sin que este se mueva): Fourier, ′q=-kdT/dx; convección (con el movimiento de un fluido): Newton, ′Q=hA(T_{s}-T_{∞}); radiación (ondas electromagnéticas, sin necesidad de medio): Stefan-Boltzmann, ′Q=εσ A(T_{s}^{4}-T_{alr}^{4}). La segunda: todas tienen la misma forma «diferencia de temperatura partida por una resistencia», y por eso en el tema 3 se tratan como resistencias eléctricas. Y la tercera: atención: h no es una propiedad del material : depende de la geometría, del fluido y de la velocidad."
+"say": "La primera idea es esta: el calor pasa de caliente a frío por tres mecanismos distintos y cada uno tiene su ley: conducción (por el material, sin que este se mueva): Fourier, ′q=-kdT/dx; convección (con el movimiento de un fluido): Newton, ′Q=hA(T_{s}-T_{∞}); radiación (ondas electromagnéticas, sin necesidad de medio): Stefan-Boltzmann, ′Q=εσ A(T_{s}^{4}-T_{alr}^{4}). La segunda: todas tienen la misma forma «diferencia de temperatura partida por una resistencia», y por eso en el tema 3 se tratan como resistencias eléctricas. Y la tercera: atención: h no es una propiedad del material : depende de la geometría, del fluido y de la velocidad.",
+"_head": "En pocas ideas",
+"_items": [
+"El calor pasa de caliente a frío por tres mecanismos distintos y cada uno tiene su ley…",
+"Todas tienen la misma forma «diferencia de temperatura partida por una resistencia», y por eso…",
+"Atención: h no es una propiedad del material : depende de la geometría, del fluido y de la…"
+]
 },
 {
 "t": "end",
@@ -95,16 +109,30 @@ window.REELS = [
 "say": "Vamos con el balance de energía: lo primero que se escribe. Todos los problemas empiezan igual: dibuja el sistema, escribe qué entra, qué sale y qué se acumula, ′E_{ent}-′E_{sal}+′E_{gen}=dE/dt. En una superficie no hay masa ni generación: lo que llega por conducción se va por convección y radiación."
 },
 {
-"t": "steps",
-"head": "En pocas ideas",
+"t": "img",
+"src": "reels-img/t1-3.webp",
+"head": "Míralo en la figura",
+"d": 9,
+"cap": "Lo que entra, más lo que se genera, menos lo que sale, es lo que se acumula; en régimen permanente la acumulación es nula.",
+"say": "Mira esta figura del tema. Lo que entra, más lo que se genera, menos lo que sale, es lo que se acumula; en régimen permanente la acumulación es nula."
+},
+{
+"t": "mapa",
+"head": "El balance de energía: lo…",
 "items": [
-"Todos los problemas empiezan igual: dibuja el sistema, escribe qué entra, qué sale y qué se…",
-"En una superficie no hay masa ni generación: lo que llega por conducción se va por convección…",
-"Si además el régimen es permanente , dE/dt=0 y el problema se reduce a igualar flujos."
+"Todos los problemas empiezan igual: dibuja el sistema, escribe qué entra, qué…",
+"En una superficie no hay masa ni generación: lo que llega por conducción se va…",
+"Si además el régimen es permanente , dE/dt=0 y el problema se reduce a igualar…"
 ],
 "d": 11,
 "cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
-"say": "La primera idea es esta: todos los problemas empiezan igual: dibuja el sistema, escribe qué entra, qué sale y qué se acumula, ′E_{ent}-′E_{sal}+′E_{gen}=dE/dt. La segunda: en una superficie no hay masa ni generación: lo que llega por conducción se va por convección y radiación. Y la tercera: si además el régimen es permanente, dE/dt=0 y el problema se reduce a igualar flujos."
+"say": "La primera idea es esta: todos los problemas empiezan igual: dibuja el sistema, escribe qué entra, qué sale y qué se acumula, ′E_{ent}-′E_{sal}+′E_{gen}=dE/dt. La segunda: en una superficie no hay masa ni generación: lo que llega por conducción se va por convección y radiación. Y la tercera: si además el régimen es permanente, dE/dt=0 y el problema se reduce a igualar flujos.",
+"_head": "En pocas ideas",
+"_items": [
+"Todos los problemas empiezan igual: dibuja el sistema, escribe qué entra, qué sale y qué se…",
+"En una superficie no hay masa ni generación: lo que llega por conducción se va por convección…",
+"Si además el régimen es permanente , dE/dt=0 y el problema se reduce a igualar flujos."
+]
 },
 {
 "t": "end",
@@ -132,6 +160,14 @@ window.REELS = [
 "d": 6,
 "cap": "",
 "say": "Vamos con los tres mecanismos."
+},
+{
+"t": "img",
+"src": "reels-img/t1-5.webp",
+"head": "Míralo en la figura",
+"d": 9,
+"cap": "Por contacto en sólidos o fluidos en reposo (conducción), por movimiento del fluido (convección) y por ondas electromagnéticas (radiación).",
+"say": "Mira esta figura del tema. Por contacto en sólidos o fluidos en reposo (conducción), por movimiento del fluido (convección) y por ondas electromagnéticas (radiación)."
 },
 {
 "t": "tex",
@@ -231,6 +267,14 @@ window.REELS = [
 "say": "Vamos con método paso a paso · Los tres mecanismos y el balance…."
 },
 {
+"t": "img",
+"src": "reels-img/t1-8.webp",
+"head": "Míralo en la figura",
+"d": 9,
+"cap": "Mueve los controles y observa cómo cambia el resultado: es el mismo cálculo que hay que saber hacer a mano con el formulario.",
+"say": "Mira esta figura del tema. Mueve los controles y observa cómo cambia el resultado: es el mismo cálculo que hay que saber hacer a mano con el formulario."
+},
+{
 "t": "steps",
 "head": "Paso a paso",
 "items": [
@@ -279,6 +323,14 @@ window.REELS = [
 "say": "En un minuto, lo esencial de la ecuación general de la conducción. Objetivo: escribir la ecuación general de la conducción en cartesianas, cilíndricas y esféricas, simplificarla justificando las hipótesis y plantear las condiciones de contorno."
 },
 {
+"t": "img",
+"src": "reels-img/t2-1.webp",
+"head": "Míralo en la figura",
+"d": 9,
+"cap": "Cada superficie se describe con una de estas condiciones, que junto con la ecuación del calor determinan la solución.",
+"say": "Mira esta figura del tema. Cada superficie se describe con una de estas condiciones, que junto con la ecuación del calor determinan la solución."
+},
+{
 "t": "steps",
 "head": "Paso a paso",
 "items": [
@@ -319,16 +371,30 @@ window.REELS = [
 "say": "Vamos con la ecuación del calor es un balance en un cubito. Si haces un balance de energía en un cubito de material, el calor neto que entra por conducción más lo que se genera dentro es lo que se acumula: ∇·(k∇ T)+′q_{g}=ρ c(∂ T)/(∂ t). Con k constante: ∇^{2}T+(′q_{g})/k=1/α(∂ T)/(∂ t)."
 },
 {
-"t": "steps",
-"head": "En pocas ideas",
+"t": "img",
+"src": "reels-img/t2-2.webp",
+"head": "Míralo en la figura",
+"d": 9,
+"cap": "Mueve los controles y observa cómo cambia el resultado: es el mismo cálculo que hay que saber hacer a mano con el formulario.",
+"say": "Mira esta figura del tema. Mueve los controles y observa cómo cambia el resultado: es el mismo cálculo que hay que saber hacer a mano con el formulario."
+},
+{
+"t": "mapa",
+"head": "La ecuación del calor es un…",
 "items": [
-"Si haces un balance de energía en un cubito de material, el calor neto que entra por…",
+"Si haces un balance de energía en un cubito de material, el calor neto que…",
 "Con k constante: ∇^{2}T+(′q_{g})/k=1/α(∂ T)/(∂ t).",
-"La difusividad térmica α=k/(ρ c_{p}) (m²/s) mide cómo de rápido «se entera» el interior de lo…"
+"La difusividad térmica α=k/(ρ c_{p}) (m²/s) mide cómo de rápido «se entera» el…"
 ],
 "d": 11,
 "cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
-"say": "La primera idea es esta: si haces un balance de energía en un cubito de material, el calor neto que entra por conducción más lo que se genera dentro es lo que se acumula: ∇·(k∇ T)+′q_{g}=ρ c(∂ T)/(∂ t). La segunda: con k constante: ∇^{2}T+(′q_{g})/k=1/α(∂ T)/(∂ t). Y la tercera: la difusividad térmica α=k/(ρ c_{p}) (m²/s) mide cómo de rápido «se entera» el interior de lo que pasa fuera: el cobre (10^{-4}) es rapidísimo; el acero (10^{-5}), unas diez veces más lento."
+"say": "La primera idea es esta: si haces un balance de energía en un cubito de material, el calor neto que entra por conducción más lo que se genera dentro es lo que se acumula: ∇·(k∇ T)+′q_{g}=ρ c(∂ T)/(∂ t). La segunda: con k constante: ∇^{2}T+(′q_{g})/k=1/α(∂ T)/(∂ t). Y la tercera: la difusividad térmica α=k/(ρ c_{p}) (m²/s) mide cómo de rápido «se entera» el interior de lo que pasa fuera: el cobre (10^{-4}) es rapidísimo; el acero (10^{-5}), unas diez veces más lento.",
+"_head": "En pocas ideas",
+"_items": [
+"Si haces un balance de energía en un cubito de material, el calor neto que entra por…",
+"Con k constante: ∇^{2}T+(′q_{g})/k=1/α(∂ T)/(∂ t).",
+"La difusividad térmica α=k/(ρ c_{p}) (m²/s) mide cómo de rápido «se entera» el interior de lo…"
+]
 },
 {
 "t": "end",
@@ -358,16 +424,30 @@ window.REELS = [
 "say": "Vamos con cómo resolver: simplificar, integrar, condiciones de contorno. Receta única: (1) elige el sistema de coordenadas que encaja con la geometría (cartesianas, cilíndricas, esféricas); (2) tacha términos: ¿permanente? (∂/∂ t=0) ¿unidimensional?"
 },
 {
-"t": "steps",
-"head": "En pocas ideas",
+"t": "img",
+"src": "reels-img/t2-3.webp",
+"head": "Míralo en la figura",
+"d": 9,
+"cap": "Cambia las condiciones de contorno y la generación: el perfil de temperatura cambia de forma.",
+"say": "Mira esta figura del tema. Cambia las condiciones de contorno y la generación: el perfil de temperatura cambia de forma."
+},
+{
+"t": "mapa",
+"head": "Cómo resolver: simplificar…",
 "items": [
-"Receta única: (1) elige el sistema de coordenadas que encaja con la geometría (cartesianas…",
+"Receta única: (1) elige el sistema de coordenadas que encaja con la geometría…",
 "(∂/∂ t=0) ¿unidimensional?",
-"¿hay generación?; (3) integra la EDO resultante; (4) determina las constantes con las…"
+"¿hay generación?; (3) integra la EDO resultante; (4) determina las constantes…"
 ],
 "d": 11,
 "cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
-"say": "La primera idea es esta: receta única: (1) elige el sistema de coordenadas que encaja con la geometría (cartesianas, cilíndricas, esféricas); (2) tacha términos: ¿permanente? La segunda: (∂/∂ t=0) ¿unidimensional? Y la tercera: ¿hay generación?; (3) integra la EDO resultante; (4) determina las constantes con las condiciones de contorno : temperatura fija (Dirichlet), flujo fijo o aislado (Neumann: dT/dx=0) o convección (-kdT/dx=h(T-T_{∞}))."
+"say": "La primera idea es esta: receta única: (1) elige el sistema de coordenadas que encaja con la geometría (cartesianas, cilíndricas, esféricas); (2) tacha términos: ¿permanente? La segunda: (∂/∂ t=0) ¿unidimensional? Y la tercera: ¿hay generación?; (3) integra la EDO resultante; (4) determina las constantes con las condiciones de contorno : temperatura fija (Dirichlet), flujo fijo o aislado (Neumann: dT/dx=0) o convección (-kdT/dx=h(T-T_{∞})).",
+"_head": "En pocas ideas",
+"_items": [
+"Receta única: (1) elige el sistema de coordenadas que encaja con la geometría (cartesianas…",
+"(∂/∂ t=0) ¿unidimensional?",
+"¿hay generación?; (3) integra la EDO resultante; (4) determina las constantes con las…"
+]
 },
 {
 "t": "end",
@@ -445,6 +525,14 @@ window.REELS = [
 "d": 6,
 "cap": "",
 "say": "Vamos con ecuación general de la conducción."
+},
+{
+"t": "img",
+"src": "reels-img/t2-6.webp",
+"head": "Míralo en la figura",
+"d": 9,
+"cap": "Aplicar el balance de energía a un elemento diferencial y la ley de Fourier da la ecuación del calor.",
+"say": "Mira esta figura del tema. Aplicar el balance de energía a un elemento diferencial y la ley de Fourier da la ecuación del calor."
 },
 {
 "t": "tex",
@@ -554,6 +642,14 @@ window.REELS = [
 "say": "En un minuto, lo esencial de conducción unidimensional permanente y aletas. Objetivo: resolver paredes planas, cilindros y esferas con la analogía eléctrica, aplicar el concepto de radio crítico y calcular aletas con su eficiencia y su efectividad."
 },
 {
+"t": "img",
+"src": "reels-img/t3-1.webp",
+"head": "Míralo en la figura",
+"d": 9,
+"cap": "Su temperatura baja desde la base hacia la punta, por eso no todo su área es igual de eficaz: de ahí la eficiencia de aleta.",
+"say": "Mira esta figura del tema. Su temperatura baja desde la base hacia la punta, por eso no todo su área es igual de eficaz: de ahí la eficiencia de aleta."
+},
+{
 "t": "steps",
 "head": "Paso a paso",
 "items": [
@@ -594,16 +690,30 @@ window.REELS = [
 "say": "Vamos con resistencias térmicas: la ley de Ohm del calor. En régimen permanente y unidimensional, el calor es como una corriente: ′Q=(Δ T)/(R_{total}). Cada capa es una resistencia: pared plana R=L/kA; cilindro R=(ln(r_{e}/r_{i}))/(2π kL); esfera R=(1/r_{i}-1/r_{e})/(4π k); convección R=1/hA."
 },
 {
-"t": "steps",
-"head": "En pocas ideas",
+"t": "img",
+"src": "reels-img/t3-2.webp",
+"head": "Míralo en la figura",
+"d": 9,
+"cap": "Cada capa y cada superficie con convección aportan una resistencia térmica; el flujo es la diferencia total de temperaturas dividida entre su suma.",
+"say": "Mira esta figura del tema. Cada capa y cada superficie con convección aportan una resistencia térmica; el flujo es la diferencia total de temperaturas dividida entre su suma."
+},
+{
+"t": "mapa",
+"head": "Resistencias térmicas: la ley…",
 "items": [
-"En régimen permanente y unidimensional, el calor es como una corriente: ′Q=(Δ T)/(R_{total}).",
-"Cada capa es una resistencia: pared plana R=L/kA; cilindro R=(ln(r_{e}/r_{i}))/(2π kL); esfera…",
-"Las capas «en serie» se suman; si el calor tiene dos caminos para la misma diferencia de…"
+"En régimen permanente y unidimensional, el calor es como una corriente: ′Q=(Δ…",
+"Cada capa es una resistencia: pared plana R=L/kA; cilindro…",
+"Las capas «en serie» se suman; si el calor tiene dos caminos para la misma…"
 ],
 "d": 11,
 "cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
-"say": "La primera idea es esta: en régimen permanente y unidimensional, el calor es como una corriente: ′Q=(Δ T)/(R_{total}). La segunda: cada capa es una resistencia: pared plana R=L/kA; cilindro R=(ln(r_{e}/r_{i}))/(2π kL); esfera R=(1/r_{i}-1/r_{e})/(4π k); convección R=1/hA. Y la tercera: las capas «en serie» se suman; si el calor tiene dos caminos para la misma diferencia de temperatura (convección y radiación sobre la misma superficie), van «en paralelo»."
+"say": "La primera idea es esta: en régimen permanente y unidimensional, el calor es como una corriente: ′Q=(Δ T)/(R_{total}). La segunda: cada capa es una resistencia: pared plana R=L/kA; cilindro R=(ln(r_{e}/r_{i}))/(2π kL); esfera R=(1/r_{i}-1/r_{e})/(4π k); convección R=1/hA. Y la tercera: las capas «en serie» se suman; si el calor tiene dos caminos para la misma diferencia de temperatura (convección y radiación sobre la misma superficie), van «en paralelo».",
+"_head": "En pocas ideas",
+"_items": [
+"En régimen permanente y unidimensional, el calor es como una corriente: ′Q=(Δ T)/(R_{total}).",
+"Cada capa es una resistencia: pared plana R=L/kA; cilindro R=(ln(r_{e}/r_{i}))/(2π kL); esfera…",
+"Las capas «en serie» se suman; si el calor tiene dos caminos para la misma diferencia de…"
+]
 },
 {
 "t": "end",
@@ -633,16 +743,22 @@ window.REELS = [
 "say": "Vamos con radio crítico y aletas. Aislar un tubo puede, paradójicamente, aumentar las pérdidas: al añadir aislante crece la superficie de convección. Hay un radio crítico r_{cr}=k/h (cilindro) o 2k/h (esfera): si el radio exterior es menor que él, poner aislante empeora hasta que se supera r_{cr}."
 },
 {
-"t": "steps",
-"head": "En pocas ideas",
+"t": "mapa",
+"head": "Radio crítico y aletas",
 "items": [
-"Aislar un tubo puede, paradójicamente, aumentar las pérdidas: al añadir aislante crece la…",
-"Hay un radio crítico r_{cr}=k/h (cilindro) o 2k/h (esfera): si el radio exterior es menor que…",
+"Aislar un tubo puede, paradójicamente, aumentar las pérdidas: al añadir…",
+"Hay un radio crítico r_{cr}=k/h (cilindro) o 2k/h (esfera): si el radio…",
 "Es relevante en cables y tuberías finas."
 ],
 "d": 11,
 "cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
-"say": "La primera idea es esta: aislar un tubo puede, paradójicamente, aumentar las pérdidas: al añadir aislante crece la superficie de convección. La segunda: hay un radio crítico r_{cr}=k/h (cilindro) o 2k/h (esfera): si el radio exterior es menor que él, poner aislante empeora hasta que se supera r_{cr}. Y la tercera: es relevante en cables y tuberías finas."
+"say": "La primera idea es esta: aislar un tubo puede, paradójicamente, aumentar las pérdidas: al añadir aislante crece la superficie de convección. La segunda: hay un radio crítico r_{cr}=k/h (cilindro) o 2k/h (esfera): si el radio exterior es menor que él, poner aislante empeora hasta que se supera r_{cr}. Y la tercera: es relevante en cables y tuberías finas.",
+"_head": "En pocas ideas",
+"_items": [
+"Aislar un tubo puede, paradójicamente, aumentar las pérdidas: al añadir aislante crece la…",
+"Hay un radio crítico r_{cr}=k/h (cilindro) o 2k/h (esfera): si el radio exterior es menor que…",
+"Es relevante en cables y tuberías finas."
+]
 },
 {
 "t": "end",
@@ -670,6 +786,14 @@ window.REELS = [
 "d": 6,
 "cap": "Las resistencias térmicas se suman en serie.",
 "say": "Vamos con pared plana: analogía eléctrica. El flujo de calor en una pared es como una corriente, y la diferencia de temperaturas es como una tensión. Las resistencias térmicas se suman en serie."
+},
+{
+"t": "img",
+"src": "reels-img/t3-5.webp",
+"head": "Míralo en la figura",
+"d": 9,
+"cap": "Cambia espesores y conductividades: el reparto de temperaturas es proporcional a las resistencias.",
+"say": "Mira esta figura del tema. Cambia espesores y conductividades: el reparto de temperaturas es proporcional a las resistencias."
 },
 {
 "t": "tex",
@@ -776,6 +900,14 @@ window.REELS = [
 "say": "Vamos con método paso a paso · Conducción unidimensional…."
 },
 {
+"t": "img",
+"src": "reels-img/t3-8.webp",
+"head": "Míralo en la figura",
+"d": 9,
+"cap": "Mueve los controles y observa cómo cambia el resultado: es el mismo cálculo que hay que saber hacer a mano con el formulario.",
+"say": "Mira esta figura del tema. Mueve los controles y observa cómo cambia el resultado: es el mismo cálculo que hay que saber hacer a mano con el formulario."
+},
+{
 "t": "steps",
 "head": "Paso a paso",
 "items": [
@@ -824,6 +956,14 @@ window.REELS = [
 "say": "Vamos con pared compuesta, paso a paso. Cuando hay varias capas en serie, la analogía eléctrica convierte el problema en un circuito de resistencias térmicas: se calcula cada R, se suman y el flujo sale de dividir la diferencia total de temperatura entre la suma."
 },
 {
+"t": "img",
+"src": "reels-img/t3-9.webp",
+"head": "Míralo en la figura",
+"d": 9,
+"cap": "Sube el paso: se calculan R₁ y R₂, se suman, se obtiene q y, con él, la temperatura de la interfaz.",
+"say": "Mira esta figura del tema. Sube el paso: se calculan R₁ y R₂, se suman, se obtiene q y, con él, la temperatura de la interfaz."
+},
+{
 "t": "text",
 "head": "Cuidado",
 "body": "Sumar temperaturas o flujos en lugar de resistencias. Olvidar las unidades: L en metros, k en W/m·K y A en m². Creer que la capa más delgada tiene siempre la menor resistencia: depende de k.",
@@ -855,6 +995,14 @@ window.REELS = [
 "d": 6,
 "cap": "Objetivo: discretizar la ecuación de la conducción por diferencias finitas, escribir la ecuación de cada tipo de nodo y resolver el sistema o avanzar…",
 "say": "En un minuto, lo esencial de métodos numéricos en conducción. Objetivo: discretizar la ecuación de la conducción por diferencias finitas, escribir la ecuación de cada tipo de nodo y resolver el sistema o avanzar en el tiempo."
+},
+{
+"t": "img",
+"src": "reels-img/t4-1.webp",
+"head": "Míralo en la figura",
+"d": 9,
+"cap": "En diferencias finitas la ecuación de Laplace se convierte en un sistema algebraico donde cada temperatura depende de las adyacentes.",
+"say": "Mira esta figura del tema. En diferencias finitas la ecuación de Laplace se convierte en un sistema algebraico donde cada temperatura depende de las adyacentes."
 },
 {
 "t": "steps",
@@ -897,16 +1045,30 @@ window.REELS = [
 "say": "Vamos con convertir la ecuación en un sistema de ecuaciones. Cuando la geometría o las condiciones de contorno no permiten resolver la ecuación a mano, se discretiza : se reparte el material en nodos y en cada nodo se hace un balance de energía con los vecinos. En 1D permanente con generación el nodo interior da T_{i-1}-2T_{i}+T_{i+1}+(′q_{g}Δ x^{2})/k=0: cada temperatura es, esencialmente, el promedio de sus vecinos (más un término de generación)."
 },
 {
-"t": "steps",
-"head": "En pocas ideas",
+"t": "img",
+"src": "reels-img/t4-2.webp",
+"head": "Míralo en la figura",
+"d": 9,
+"cap": "El error cae de forma geométrica con las iteraciones; se detiene cuando la variación entre iteraciones es despreciable.",
+"say": "Mira esta figura del tema. El error cae de forma geométrica con las iteraciones; se detiene cuando la variación entre iteraciones es despreciable."
+},
+{
+"t": "mapa",
+"head": "Convertir la ecuación en un…",
 "items": [
-"Cuando la geometría o las condiciones de contorno no permiten resolver la ecuación a mano, se…",
-"En 1D permanente con generación el nodo interior da T_{i-1}-2T_{i}+T_{i+1}+(′q_{g}Δ…",
-"En 2D con malla cuadrada, T_{nodo}=1/4(T_{izq}+T_{der}+T_{sup}+T_{inf}) si no hay generación."
+"Cuando la geometría o las condiciones de contorno no permiten resolver la…",
+"En 1D permanente con generación el nodo interior da…",
+"En 2D con malla cuadrada, T_{nodo}=1/4(T_{izq}+T_{der}+T_{sup}+T_{inf}) si no…"
 ],
 "d": 11,
 "cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
-"say": "La primera idea es esta: cuando la geometría o las condiciones de contorno no permiten resolver la ecuación a mano, se discretiza : se reparte el material en nodos y en cada nodo se hace un balance de energía con los vecinos. La segunda: en 1D permanente con generación el nodo interior da T_{i-1}-2T_{i}+T_{i+1}+(′q_{g}Δ x^{2})/k=0: cada temperatura es, esencialmente, el promedio de sus vecinos (más un término de generación). Y la tercera: en 2D con malla cuadrada, T_{nodo}=1/4(T_{izq}+T_{der}+T_{sup}+T_{inf}) si no hay generación."
+"say": "La primera idea es esta: cuando la geometría o las condiciones de contorno no permiten resolver la ecuación a mano, se discretiza : se reparte el material en nodos y en cada nodo se hace un balance de energía con los vecinos. La segunda: en 1D permanente con generación el nodo interior da T_{i-1}-2T_{i}+T_{i+1}+(′q_{g}Δ x^{2})/k=0: cada temperatura es, esencialmente, el promedio de sus vecinos (más un término de generación). Y la tercera: en 2D con malla cuadrada, T_{nodo}=1/4(T_{izq}+T_{der}+T_{sup}+T_{inf}) si no hay generación.",
+"_head": "En pocas ideas",
+"_items": [
+"Cuando la geometría o las condiciones de contorno no permiten resolver la ecuación a mano, se…",
+"En 1D permanente con generación el nodo interior da T_{i-1}-2T_{i}+T_{i+1}+(′q_{g}Δ…",
+"En 2D con malla cuadrada, T_{nodo}=1/4(T_{izq}+T_{der}+T_{sup}+T_{inf}) si no hay generación."
+]
 },
 {
 "t": "end",
@@ -936,16 +1098,30 @@ window.REELS = [
 "say": "Vamos con régimen transitorio: explícito frente a implícito. En transitorio se avanza paso a paso en el tiempo. El explícito calcula la nueva temperatura directamente de las anteriores: T_{i}^{p+1}=τ(T_{i-1}^{p}+T_{i+1}^{p})+(1-2τ)T_{i}^{p} con τ=(αΔ t)/(Δ x^{2})."
 },
 {
-"t": "steps",
-"head": "En pocas ideas",
+"t": "img",
+"src": "reels-img/t4-3.webp",
+"head": "Míralo en la figura",
+"d": 9,
+"cap": "Mueve los controles y observa cómo cambia el resultado: es el mismo cálculo que hay que saber hacer a mano con el formulario.",
+"say": "Mira esta figura del tema. Mueve los controles y observa cómo cambia el resultado: es el mismo cálculo que hay que saber hacer a mano con el formulario."
+},
+{
+"t": "mapa",
+"head": "Régimen transitorio: explícito…",
 "items": [
 "En transitorio se avanza paso a paso en el tiempo.",
 "El explícito calcula la nueva temperatura directamente de las anteriores…",
-"Es simple pero solo es estable si τ≤1/2 (1D) o τ≤1/4 (2D): si lo incumples, la solución…"
+"Es simple pero solo es estable si τ≤1/2 (1D) o τ≤1/4 (2D): si lo incumples, la…"
 ],
 "d": 11,
 "cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
-"say": "La primera idea es esta: en transitorio se avanza paso a paso en el tiempo. La segunda: el explícito calcula la nueva temperatura directamente de las anteriores: T_{i}^{p+1}=τ(T_{i-1}^{p}+T_{i+1}^{p})+(1-2τ)T_{i}^{p} con τ=(αΔ t)/(Δ x^{2}). Y la tercera: es simple pero solo es estable si τ≤1/2 (1D) o τ≤1/4 (2D): si lo incumples, la solución «explota»."
+"say": "La primera idea es esta: en transitorio se avanza paso a paso en el tiempo. La segunda: el explícito calcula la nueva temperatura directamente de las anteriores: T_{i}^{p+1}=τ(T_{i-1}^{p}+T_{i+1}^{p})+(1-2τ)T_{i}^{p} con τ=(αΔ t)/(Δ x^{2}). Y la tercera: es simple pero solo es estable si τ≤1/2 (1D) o τ≤1/4 (2D): si lo incumples, la solución «explota».",
+"_head": "En pocas ideas",
+"_items": [
+"En transitorio se avanza paso a paso en el tiempo.",
+"El explícito calcula la nueva temperatura directamente de las anteriores…",
+"Es simple pero solo es estable si τ≤1/2 (1D) o τ≤1/4 (2D): si lo incumples, la solución…"
+]
 },
 {
 "t": "end",
@@ -1073,6 +1249,14 @@ window.REELS = [
 "say": "Vamos con método paso a paso · Métodos numéricos en conducción."
 },
 {
+"t": "img",
+"src": "reels-img/t4-8.webp",
+"head": "Míralo en la figura",
+"d": 9,
+"cap": "Cambia la malla y las condiciones: la solución se obtiene iterando promedios.",
+"say": "Mira esta figura del tema. Cambia la malla y las condiciones: la solución se obtiene iterando promedios."
+},
+{
 "t": "steps",
 "head": "Paso a paso",
 "items": [
@@ -1121,6 +1305,14 @@ window.REELS = [
 "say": "En un minuto, lo esencial de conducción en régimen transitorio. Objetivo: decidir si vale el modelo de sistemas concentrados con el número de Biot, aplicar la solución de un término y leer los gráficos de Heisler."
 },
 {
+"t": "img",
+"src": "reels-img/t5-1.webp",
+"head": "Míralo en la figura",
+"d": 9,
+"cap": "Con Biot pequeño el interior se mantiene uniforme y la temperatura decae exponencialmente con una constante de tiempo.",
+"say": "Mira esta figura del tema. Con Biot pequeño el interior se mantiene uniforme y la temperatura decae exponencialmente con una constante de tiempo."
+},
+{
 "t": "steps",
 "head": "Paso a paso",
 "items": [
@@ -1161,16 +1353,30 @@ window.REELS = [
 "say": "Vamos con el número de Biot decide cómo se resuelve. Un cuerpo caliente que se enfría tiene dos «resistencias»: la interna (conducción dentro del sólido, L_{c}/k) y la externa (convección, 1/h). Su cociente es el número de Biot Bi=(hL_{c})/k con L_{c}=V/A_{s}."
 },
 {
-"t": "steps",
-"head": "En pocas ideas",
+"t": "img",
+"src": "reels-img/t5-2.webp",
+"head": "Míralo en la figura",
+"d": 9,
+"cap": "Si la convección externa es lenta frente a la conducción interna el cuerpo es isotermo; si no, aparecen gradientes dentro.",
+"say": "Mira esta figura del tema. Si la convección externa es lenta frente a la conducción interna el cuerpo es isotermo; si no, aparecen gradientes dentro."
+},
+{
+"t": "mapa",
+"head": "El número de Biot decide cómo…",
 "items": [
-"Un cuerpo caliente que se enfría tiene dos «resistencias»: la interna (conducción dentro del…",
+"Un cuerpo caliente que se enfría tiene dos «resistencias»: la interna…",
 "Su cociente es el número de Biot Bi=(hL_{c})/k con L_{c}=V/A_{s}.",
-"Si Bi<0,1, la resistencia interna es despreciable y el cuerpo está a temperatura uniforme en…"
+"Si Bi<0,1, la resistencia interna es despreciable y el cuerpo está a…"
 ],
 "d": 11,
 "cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
-"say": "La primera idea es esta: un cuerpo caliente que se enfría tiene dos «resistencias»: la interna (conducción dentro del sólido, L_{c}/k) y la externa (convección, 1/h). La segunda: su cociente es el número de Biot Bi=(hL_{c})/k con L_{c}=V/A_{s}. Y la tercera: si Bi<0,1, la resistencia interna es despreciable y el cuerpo está a temperatura uniforme en cada instante: es el sistema concentrado, un problema de una sola temperatura, (T-T_{∞})/(T_{i}-T_{∞})=e^{-bt} con b=(hA_{s})/(ρ Vc_{p})."
+"say": "La primera idea es esta: un cuerpo caliente que se enfría tiene dos «resistencias»: la interna (conducción dentro del sólido, L_{c}/k) y la externa (convección, 1/h). La segunda: su cociente es el número de Biot Bi=(hL_{c})/k con L_{c}=V/A_{s}. Y la tercera: si Bi<0,1, la resistencia interna es despreciable y el cuerpo está a temperatura uniforme en cada instante: es el sistema concentrado, un problema de una sola temperatura, (T-T_{∞})/(T_{i}-T_{∞})=e^{-bt} con b=(hA_{s})/(ρ Vc_{p}).",
+"_head": "En pocas ideas",
+"_items": [
+"Un cuerpo caliente que se enfría tiene dos «resistencias»: la interna (conducción dentro del…",
+"Su cociente es el número de Biot Bi=(hL_{c})/k con L_{c}=V/A_{s}.",
+"Si Bi<0,1, la resistencia interna es despreciable y el cuerpo está a temperatura uniforme en…"
+]
 },
 {
 "t": "end",
@@ -1200,16 +1406,30 @@ window.REELS = [
 "say": "Vamos con si el Biot es grande: Fourier, un término y semiinfinito. Si Bi>0,1 hay gradientes dentro del cuerpo y hay que usar la solución completa. Con el número de Fourier Fo=(α t)/(L^{2})>0,2 basta el primer término de la serie: θ=A_{1}e^{-λ_{1}^{2}Fo}cos(λ_{1}x/L) (pared; análogo en cilindro y esfera), con A_{1} y λ_{1} tabulados según Bi (en una pared, λ_{1}tanλ_{1}=Bi)."
 },
 {
-"t": "steps",
-"head": "En pocas ideas",
+"t": "img",
+"src": "reels-img/t5-3.webp",
+"head": "Míralo en la figura",
+"d": 9,
+"cap": "Cambia h y el tamaño: con Bi pequeño el cuerpo se enfría uniforme; con Bi grande, el centro tarda mucho más.",
+"say": "Mira esta figura del tema. Cambia h y el tamaño: con Bi pequeño el cuerpo se enfría uniforme; con Bi grande, el centro tarda mucho más."
+},
+{
+"t": "mapa",
+"head": "Si el Biot es grande: Fourier…",
 "items": [
 "Si Bi>0,1 hay gradientes dentro del cuerpo y hay que usar la solución completa.",
-"Con el número de Fourier Fo=(α t)/(L^{2})>0,2 basta el primer término de la serie…",
-"Para tiempos cortos, o un cuerpo muy grueso, el centro no se ha enterado de nada: se usa el…"
+"Con el número de Fourier Fo=(α t)/(L^{2})>0,2 basta el primer término de la…",
+"Para tiempos cortos, o un cuerpo muy grueso, el centro no se ha enterado de…"
 ],
 "d": 11,
 "cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
-"say": "La primera idea es esta: si Bi>0,1 hay gradientes dentro del cuerpo y hay que usar la solución completa. La segunda: con el número de Fourier Fo=(α t)/(L^{2})>0,2 basta el primer término de la serie: θ=A_{1}e^{-λ_{1}^{2}Fo}cos(λ_{1}x/L) (pared; análogo en cilindro y esfera), con A_{1} y λ_{1} tabulados según Bi (en una pared, λ_{1}tanλ_{1}=Bi). Y la tercera: para tiempos cortos, o un cuerpo muy grueso, el centro no se ha enterado de nada: se usa el sólido semiinfinito, (T-T_{i})/(T_{s}-T_{i})=erfc(x/(2√(α t))), donde la profundidad de penetración es del orden de √(α t)."
+"say": "La primera idea es esta: si Bi>0,1 hay gradientes dentro del cuerpo y hay que usar la solución completa. La segunda: con el número de Fourier Fo=(α t)/(L^{2})>0,2 basta el primer término de la serie: θ=A_{1}e^{-λ_{1}^{2}Fo}cos(λ_{1}x/L) (pared; análogo en cilindro y esfera), con A_{1} y λ_{1} tabulados según Bi (en una pared, λ_{1}tanλ_{1}=Bi). Y la tercera: para tiempos cortos, o un cuerpo muy grueso, el centro no se ha enterado de nada: se usa el sólido semiinfinito, (T-T_{i})/(T_{s}-T_{i})=erfc(x/(2√(α t))), donde la profundidad de penetración es del orden de √(α t).",
+"_head": "En pocas ideas",
+"_items": [
+"Si Bi>0,1 hay gradientes dentro del cuerpo y hay que usar la solución completa.",
+"Con el número de Fourier Fo=(α t)/(L^{2})>0,2 basta el primer término de la serie…",
+"Para tiempos cortos, o un cuerpo muy grueso, el centro no se ha enterado de nada: se usa el…"
+]
 },
 {
 "t": "end",
@@ -1237,6 +1457,14 @@ window.REELS = [
 "d": 6,
 "cap": "Si su resistencia interna al calor es pequeña frente a la externa, se puede suponer temperatura uniforme.",
 "say": "Vamos con régimen transitorio: la capacidad térmica. Cuando un cuerpo se calienta o enfría, almacena o cede energía. Si su resistencia interna al calor es pequeña frente a la externa, se puede suponer temperatura uniforme."
+},
+{
+"t": "img",
+"src": "reels-img/t5-5.webp",
+"head": "Míralo en la figura",
+"d": 9,
+"cap": "Sube el paso: Lc, Biot, τ y tiempo de enfriamiento.",
+"say": "Mira esta figura del tema. Sube el paso: Lc, Biot, τ y tiempo de enfriamiento."
 },
 {
 "t": "tex",
@@ -1298,6 +1526,14 @@ window.REELS = [
 "say": "Vamos con método paso a paso · Conducción en régimen transitorio."
 },
 {
+"t": "img",
+"src": "reels-img/t5-7.webp",
+"head": "Míralo en la figura",
+"d": 9,
+"cap": "Mueve los controles y observa cómo cambia el resultado: es el mismo cálculo que hay que saber hacer a mano con el formulario.",
+"say": "Mira esta figura del tema. Mueve los controles y observa cómo cambia el resultado: es el mismo cálculo que hay que saber hacer a mano con el formulario."
+},
+{
 "t": "steps",
 "head": "Paso a paso",
 "items": [
@@ -1346,6 +1582,14 @@ window.REELS = [
 "say": "En un minuto, lo esencial de introducción a la convección: capa límite y números adimensionales. Objetivo: entender la capa límite hidrodinámica y la térmica, manejar los números de Reynolds, Prandtl y Nusselt y saber de dónde salen las correlaciones."
 },
 {
+"t": "img",
+"src": "reels-img/t6-1.webp",
+"head": "Míralo en la figura",
+"d": 9,
+"cap": "La capa límite hidrodinámica crece a lo largo de la placa; en ella se concentra el gradiente de velocidad y el intercambio de calor.",
+"say": "Mira esta figura del tema. La capa límite hidrodinámica crece a lo largo de la placa; en ella se concentra el gradiente de velocidad y el intercambio de calor."
+},
+{
 "t": "steps",
 "head": "Paso a paso",
 "items": [
@@ -1386,16 +1630,30 @@ window.REELS = [
 "say": "Vamos con por qué existe la capa límite. Cuando un fluido pasa junto a una pared, las partículas pegadas a ella tienen velocidad cero y la temperatura de la pared (condición de no deslizamiento). Entre la pared y la corriente libre hay una capa delgada donde la velocidad y la temperatura cambian: la capa límite (hidrodinámica, de espesor δ, y térmica, de espesor δ_{t})."
 },
 {
-"t": "steps",
-"head": "En pocas ideas",
+"t": "img",
+"src": "reels-img/t6-2.webp",
+"head": "Míralo en la figura",
+"d": 9,
+"cap": "Cambia el número de Prandtl: el espesor de la capa térmica se ajusta respecto al hidrodinámico.",
+"say": "Mira esta figura del tema. Cambia el número de Prandtl: el espesor de la capa térmica se ajusta respecto al hidrodinámico."
+},
+{
+"t": "mapa",
+"head": "Por qué existe la capa límite",
 "items": [
-"Cuando un fluido pasa junto a una pared, las partículas pegadas a ella tienen velocidad cero y…",
-"Entre la pared y la corriente libre hay una capa delgada donde la velocidad y la temperatura…",
-"Todo el calor que sale de la pared pasa primero por una fina capa de fluido en reposo, por…"
+"Cuando un fluido pasa junto a una pared, las partículas pegadas a ella tienen…",
+"Entre la pared y la corriente libre hay una capa delgada donde la velocidad y…",
+"Todo el calor que sale de la pared pasa primero por una fina capa de fluido en…"
 ],
 "d": 11,
 "cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
-"say": "La primera idea es esta: cuando un fluido pasa junto a una pared, las partículas pegadas a ella tienen velocidad cero y la temperatura de la pared (condición de no deslizamiento). La segunda: entre la pared y la corriente libre hay una capa delgada donde la velocidad y la temperatura cambian: la capa límite (hidrodinámica, de espesor δ, y térmica, de espesor δ_{t}). Y la tercera: todo el calor que sale de la pared pasa primero por una fina capa de fluido en reposo, por conducción: ′q=-k_{f}.(∂ T)/(∂ y)|_{y=0}."
+"say": "La primera idea es esta: cuando un fluido pasa junto a una pared, las partículas pegadas a ella tienen velocidad cero y la temperatura de la pared (condición de no deslizamiento). La segunda: entre la pared y la corriente libre hay una capa delgada donde la velocidad y la temperatura cambian: la capa límite (hidrodinámica, de espesor δ, y térmica, de espesor δ_{t}). Y la tercera: todo el calor que sale de la pared pasa primero por una fina capa de fluido en reposo, por conducción: ′q=-k_{f}.(∂ T)/(∂ y)|_{y=0}.",
+"_head": "En pocas ideas",
+"_items": [
+"Cuando un fluido pasa junto a una pared, las partículas pegadas a ella tienen velocidad cero y…",
+"Entre la pared y la corriente libre hay una capa delgada donde la velocidad y la temperatura…",
+"Todo el calor que sale de la pared pasa primero por una fina capa de fluido en reposo, por…"
+]
 },
 {
 "t": "end",
@@ -1425,16 +1683,30 @@ window.REELS = [
 "say": "Vamos con los números adimensionales y qué compara cada uno. El análisis dimensional reduce la convección a unos pocos números. Reynolds Re=(U L)/ν: inercia frente a viscosidad, decide laminar o turbulento (en placa, Re_{cr}≈5·10^{5}; en tubo, 2300)."
 },
 {
-"t": "steps",
-"head": "En pocas ideas",
+"t": "img",
+"src": "reels-img/t6-3.webp",
+"head": "Míralo en la figura",
+"d": 9,
+"cap": "Cada grupo adimensional compara dos efectos físicos; las correlaciones de convección se expresan como Nu = f(Re, Pr) o f(Gr, Pr).",
+"say": "Mira esta figura del tema. Cada grupo adimensional compara dos efectos físicos; las correlaciones de convección se expresan como Nu = f(Re, Pr) o f(Gr, Pr)."
+},
+{
+"t": "mapa",
+"head": "Los números adimensionales y…",
 "items": [
 "El análisis dimensional reduce la convección a unos pocos números.",
-"Reynolds Re=(U L)/ν: inercia frente a viscosidad, decide laminar o turbulento (en placa…",
-"Prandtl Pr=ν/α: difusión de cantidad de movimiento frente a la térmica (aire ≈ 0,7; agua ≈ 7…"
+"Reynolds Re=(U L)/ν: inercia frente a viscosidad, decide laminar o turbulento…",
+"Prandtl Pr=ν/α: difusión de cantidad de movimiento frente a la térmica (aire ≈…"
 ],
 "d": 11,
 "cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
-"say": "La primera idea es esta: el análisis dimensional reduce la convección a unos pocos números. La segunda: reynolds Re=(U L)/ν: inercia frente a viscosidad, decide laminar o turbulento (en placa, Re_{cr}≈5·10^{5}; en tubo, 2300). Y la tercera: prandtl Pr=ν/α: difusión de cantidad de movimiento frente a la térmica (aire ≈ 0,7; agua ≈ 7; aceites > 100) y fija la relación δ/δ_{t}≈ Pr^{1/3}."
+"say": "La primera idea es esta: el análisis dimensional reduce la convección a unos pocos números. La segunda: reynolds Re=(U L)/ν: inercia frente a viscosidad, decide laminar o turbulento (en placa, Re_{cr}≈5·10^{5}; en tubo, 2300). Y la tercera: prandtl Pr=ν/α: difusión de cantidad de movimiento frente a la térmica (aire ≈ 0,7; agua ≈ 7; aceites > 100) y fija la relación δ/δ_{t}≈ Pr^{1/3}.",
+"_head": "En pocas ideas",
+"_items": [
+"El análisis dimensional reduce la convección a unos pocos números.",
+"Reynolds Re=(U L)/ν: inercia frente a viscosidad, decide laminar o turbulento (en placa…",
+"Prandtl Pr=ν/α: difusión de cantidad de movimiento frente a la térmica (aire ≈ 0,7; agua ≈ 7…"
+]
 },
 {
 "t": "end",
@@ -1462,6 +1734,14 @@ window.REELS = [
 "d": 6,
 "cap": "La zona cerca de la pared donde la velocidad cambia es la capa límite , y allí está el gradiente térmico.",
 "say": "Vamos con capa límite. Cuando un fluido pasa sobre una superficie, la velocidad se anula en la pared (no deslizamiento). La zona cerca de la pared donde la velocidad cambia es la capa límite, y allí está el gradiente térmico."
+},
+{
+"t": "img",
+"src": "reels-img/t6-5.webp",
+"head": "Míralo en la figura",
+"d": 9,
+"cap": "Mueve los controles y observa cómo cambia el resultado: es el mismo cálculo que hay que saber hacer a mano con el formulario.",
+"say": "Mira esta figura del tema. Mueve los controles y observa cómo cambia el resultado: es el mismo cálculo que hay que saber hacer a mano con el formulario."
 },
 {
 "t": "tex",
@@ -1570,6 +1850,14 @@ window.REELS = [
 "say": "En un minuto, lo esencial de convección forzada en flujo externo. Objetivo: calcular el coeficiente de convección sobre placas planas, cilindros, esferas y bancos de tubos, eligiendo la correlación correcta y comprobando su rango."
 },
 {
+"t": "img",
+"src": "reels-img/t7-1.webp",
+"head": "Míralo en la figura",
+"d": 9,
+"cap": "La capa límite crece ordenada hasta un Reynolds crítico y luego se vuelve turbulenta, con mayor intercambio de calor y rozamiento.",
+"say": "Mira esta figura del tema. La capa límite crece ordenada hasta un Reynolds crítico y luego se vuelve turbulenta, con mayor intercambio de calor y rozamiento."
+},
+{
 "t": "steps",
 "head": "Paso a paso",
 "items": [
@@ -1610,15 +1898,28 @@ window.REELS = [
 "say": "Vamos con convección forzada externa: receta de cuatro pasos. Los problemas de flujo externo (placa, cilindro, esfera, banco de tubos) siempre se resuelven igual: (1) calcula T_{f} y busca ν, k, Pr a esa temperatura; (2) calcula Re con la longitud característica correcta (longitud de la placa, diámetro del cilindro o esfera); (3) elige la correlación según geometría y rango (laminar/turbulento, rango de Re y Pr); (4) obtén Nu, despeja h=Nuk/L y calcula ′Q=hAΔ T. La mayoría de errores vienen del paso 2 (usar la longitud equivocada) o del paso 3 (olvidar el rango de validez)."
 },
 {
-"t": "steps",
-"head": "En pocas ideas",
+"t": "img",
+"src": "reels-img/t7-2.webp",
+"head": "Míralo en la figura",
+"d": 9,
+"cap": "Más allá del punto de separación aparece una estela; el coeficiente de convección cambia según el ángulo y se correlaciona con Re y Pr.",
+"say": "Mira esta figura del tema. Más allá del punto de separación aparece una estela; el coeficiente de convección cambia según el ángulo y se correlaciona con Re y Pr."
+},
+{
+"t": "mapa",
+"head": "Convección forzada externa…",
 "items": [
-"Los problemas de flujo externo (placa, cilindro, esfera, banco de tubos) siempre se resuelven…",
-"La mayoría de errores vienen del paso 2 (usar la longitud equivocada) o del paso 3 (olvidar el…"
+"Los problemas de flujo externo (placa, cilindro, esfera, banco de tubos)…",
+"La mayoría de errores vienen del paso 2 (usar la longitud equivocada) o del…"
 ],
 "d": 9,
 "cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
-"say": "La primera idea es esta: los problemas de flujo externo (placa, cilindro, esfera, banco de tubos) siempre se resuelven igual: (1) calcula T_{f} y busca ν, k, Pr a esa temperatura; (2) calcula Re con la longitud característica correcta (longitud de la placa, diámetro del cilindro o esfera); (3) elige la correlación según geometría y rango (laminar/turbulento, rango de Re y Pr); (4) obtén Nu, despeja h=Nuk/L y calcula ′Q=hAΔ T. La segunda: la mayoría de errores vienen del paso 2 (usar la longitud equivocada) o del paso 3 (olvidar el rango de validez)."
+"say": "La primera idea es esta: los problemas de flujo externo (placa, cilindro, esfera, banco de tubos) siempre se resuelven igual: (1) calcula T_{f} y busca ν, k, Pr a esa temperatura; (2) calcula Re con la longitud característica correcta (longitud de la placa, diámetro del cilindro o esfera); (3) elige la correlación según geometría y rango (laminar/turbulento, rango de Re y Pr); (4) obtén Nu, despeja h=Nuk/L y calcula ′Q=hAΔ T. La segunda: la mayoría de errores vienen del paso 2 (usar la longitud equivocada) o del paso 3 (olvidar el rango de validez).",
+"_head": "En pocas ideas",
+"_items": [
+"Los problemas de flujo externo (placa, cilindro, esfera, banco de tubos) siempre se resuelven…",
+"La mayoría de errores vienen del paso 2 (usar la longitud equivocada) o del paso 3 (olvidar el…"
+]
 },
 {
 "t": "end",
@@ -1647,8 +1948,16 @@ window.REELS = [
 "say": "Vamos con las correlaciones más frecuentes. Placa plana: laminar (Re_{L}<5·10^{5}) Nu_{L}=0,664Re_{L}^{1/2}Pr^{1/3}; mixta (Re_{L}>5·10^{5}) Nu_{L}=(0,037Re_{L}^{4/5}-871)Pr^{1/3}. Cilindro en flujo cruzado: Churchill–Bernstein (válida para RePr>0,2)."
 },
 {
-"t": "steps",
-"head": "En pocas ideas",
+"t": "img",
+"src": "reels-img/t7-3.webp",
+"head": "Míralo en la figura",
+"d": 9,
+"cap": "Mueve los controles y observa cómo cambia el resultado: es el mismo cálculo que hay que saber hacer a mano con el formulario.",
+"say": "Mira esta figura del tema. Mueve los controles y observa cómo cambia el resultado: es el mismo cálculo que hay que saber hacer a mano con el formulario."
+},
+{
+"t": "mapa",
+"head": "Las correlaciones más frecuentes",
 "items": [
 "Placa plana: laminar (Re_{L}<5·10^{5}) Nu_{L}=0,664Re_{L}^{1/2}Pr^{1/3}; mixta…",
 "Cilindro en flujo cruzado: Churchill–Bernstein (válida para RePr>0,2).",
@@ -1656,7 +1965,13 @@ window.REELS = [
 ],
 "d": 11,
 "cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
-"say": "La primera idea es esta: placa plana: laminar (Re_{L}<5·10^{5}) Nu_{L}=0,664Re_{L}^{1/2}Pr^{1/3}; mixta (Re_{L}>5·10^{5}) Nu_{L}=(0,037Re_{L}^{4/5}-871)Pr^{1/3}. La segunda: cilindro en flujo cruzado: Churchill–Bernstein (válida para RePr>0,2). Y la tercera: esfera: Whitaker, con Nu→2 en fluido en reposo."
+"say": "La primera idea es esta: placa plana: laminar (Re_{L}<5·10^{5}) Nu_{L}=0,664Re_{L}^{1/2}Pr^{1/3}; mixta (Re_{L}>5·10^{5}) Nu_{L}=(0,037Re_{L}^{4/5}-871)Pr^{1/3}. La segunda: cilindro en flujo cruzado: Churchill–Bernstein (válida para RePr>0,2). Y la tercera: esfera: Whitaker, con Nu→2 en fluido en reposo.",
+"_head": "En pocas ideas",
+"_items": [
+"Placa plana: laminar (Re_{L}<5·10^{5}) Nu_{L}=0,664Re_{L}^{1/2}Pr^{1/3}; mixta…",
+"Cilindro en flujo cruzado: Churchill–Bernstein (válida para RePr>0,2).",
+"Esfera: Whitaker , con Nu→2 en fluido en reposo."
+]
 },
 {
 "t": "end",
@@ -1684,6 +1999,14 @@ window.REELS = [
 "d": 6,
 "cap": "Al circular un fluido sobre una placa, el número de Nusselt sigue correlaciones distintas en régimen laminar y…",
 "say": "Vamos con flujo externo sobre una placa plana. Al circular un fluido sobre una placa, el número de Nusselt sigue correlaciones distintas en régimen laminar y turbulento."
+},
+{
+"t": "img",
+"src": "reels-img/t7-5.webp",
+"head": "Míralo en la figura",
+"d": 9,
+"cap": "Aumenta la velocidad hasta pasar la transición: h sube de golpe en el régimen turbulento.",
+"say": "Mira esta figura del tema. Aumenta la velocidad hasta pasar la transición: h sube de golpe en el régimen turbulento."
 },
 {
 "t": "tex",
@@ -1789,6 +2112,14 @@ window.REELS = [
 "say": "En un minuto, lo esencial de convección forzada en flujo interno. Objetivo: distinguir el régimen y la región de entrada en conductos, elegir la correlación correcta y aplicar el balance de energía con temperatura de pared o flujo de calor constantes."
 },
 {
+"t": "img",
+"src": "reels-img/t8-1.webp",
+"head": "Míralo en la figura",
+"d": 9,
+"cap": "En un conducto el perfil se desarrolla tras una longitud de entrada y el balance usa la temperatura media entre entrada y salida.",
+"say": "Mira esta figura del tema. En un conducto el perfil se desarrolla tras una longitud de entrada y el balance usa la temperatura media entre entrada y salida."
+},
+{
 "t": "steps",
 "head": "Paso a paso",
 "items": [
@@ -1829,16 +2160,30 @@ window.REELS = [
 "say": "Vamos con flujo interno: el fluido se calienta mientras avanza. En un tubo, a diferencia de en una placa, el fluido está confinado y su temperatura cambia a lo largo del tubo : se usa la temperatura media (de mezcla) T_{m}(x), y el calor total sale de un balance de energía, ′Q=′mc_{p}(T_{sal}-T_{ent}). Luego se relaciona con la pared: ′Q=hA_{s}Δ T, con Δ T igual a T_{s}-T_{m} (constante si el flujo de calor es uniforme) o a la media logarítmica (si T_{s} es constante)."
 },
 {
-"t": "steps",
-"head": "En pocas ideas",
+"t": "img",
+"src": "reels-img/t8-2.webp",
+"head": "Míralo en la figura",
+"d": 9,
+"cap": "Mueve los controles y observa cómo cambia el resultado: es el mismo cálculo que hay que saber hacer a mano con el formulario.",
+"say": "Mira esta figura del tema. Mueve los controles y observa cómo cambia el resultado: es el mismo cálculo que hay que saber hacer a mano con el formulario."
+},
+{
+"t": "mapa",
+"head": "Flujo interno: el fluido se…",
 "items": [
-"En un tubo, a diferencia de en una placa, el fluido está confinado y su temperatura cambia a…",
-"Luego se relaciona con la pared: ′Q=hA_{s}Δ T, con Δ T igual a T_{s}-T_{m} (constante si el…",
-"Con los dos balances igualados se despeja lo que falte: longitud, temperatura de salida o…"
+"En un tubo, a diferencia de en una placa, el fluido está confinado y su…",
+"Luego se relaciona con la pared: ′Q=hA_{s}Δ T, con Δ T igual a T_{s}-T_{m}…",
+"Con los dos balances igualados se despeja lo que falte: longitud, temperatura…"
 ],
 "d": 11,
 "cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
-"say": "La primera idea es esta: en un tubo, a diferencia de en una placa, el fluido está confinado y su temperatura cambia a lo largo del tubo : se usa la temperatura media (de mezcla) T_{m}(x), y el calor total sale de un balance de energía, ′Q=′mc_{p}(T_{sal}-T_{ent}). La segunda: luego se relaciona con la pared: ′Q=hA_{s}Δ T, con Δ T igual a T_{s}-T_{m} (constante si el flujo de calor es uniforme) o a la media logarítmica (si T_{s} es constante). Y la tercera: con los dos balances igualados se despeja lo que falte: longitud, temperatura de salida o caudal."
+"say": "La primera idea es esta: en un tubo, a diferencia de en una placa, el fluido está confinado y su temperatura cambia a lo largo del tubo : se usa la temperatura media (de mezcla) T_{m}(x), y el calor total sale de un balance de energía, ′Q=′mc_{p}(T_{sal}-T_{ent}). La segunda: luego se relaciona con la pared: ′Q=hA_{s}Δ T, con Δ T igual a T_{s}-T_{m} (constante si el flujo de calor es uniforme) o a la media logarítmica (si T_{s} es constante). Y la tercera: con los dos balances igualados se despeja lo que falte: longitud, temperatura de salida o caudal.",
+"_head": "En pocas ideas",
+"_items": [
+"En un tubo, a diferencia de en una placa, el fluido está confinado y su temperatura cambia a…",
+"Luego se relaciona con la pared: ′Q=hA_{s}Δ T, con Δ T igual a T_{s}-T_{m} (constante si el…",
+"Con los dos balances igualados se despeja lo que falte: longitud, temperatura de salida o…"
+]
 },
 {
 "t": "end",
@@ -1868,16 +2213,22 @@ window.REELS = [
 "say": "Vamos con laminar o turbulento, y la región de entrada. Primero Re=(v_{m}D)/ν: bajo 2300, laminar; sobre 10⁴, turbulento. En laminar y totalmente desarrollado, Nu es una constante: 4,36 (flujo de calor uniforme) o 3,66 (T_{s} constante), y f=64/Re; h=Nuk/D no depende de la velocidad."
 },
 {
-"t": "steps",
-"head": "En pocas ideas",
+"t": "mapa",
+"head": "Laminar o turbulento, y la…",
 "items": [
 "Primero Re=(v_{m}D)/ν: bajo 2300, laminar; sobre 10⁴, turbulento.",
-"En laminar y totalmente desarrollado, Nu es una constante: 4,36 (flujo de calor uniforme) o…",
-"En la entrada el perfil se está formando y h es mayor (longitudes de entrada L_{h}≈0,05ReD…"
+"En laminar y totalmente desarrollado, Nu es una constante: 4,36 (flujo de calor…",
+"En la entrada el perfil se está formando y h es mayor (longitudes de entrada…"
 ],
 "d": 11,
 "cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
-"say": "La primera idea es esta: primero Re=(v_{m}D)/ν: bajo 2300, laminar; sobre 10⁴, turbulento. La segunda: en laminar y totalmente desarrollado, Nu es una constante: 4,36 (flujo de calor uniforme) o 3,66 (T_{s} constante), y f=64/Re; h=Nuk/D no depende de la velocidad. Y la tercera: en la entrada el perfil se está formando y h es mayor (longitudes de entrada L_{h}≈0,05ReD, L_{t}≈0,05RePrD): se usan Hausen o Sieder–Tate."
+"say": "La primera idea es esta: primero Re=(v_{m}D)/ν: bajo 2300, laminar; sobre 10⁴, turbulento. La segunda: en laminar y totalmente desarrollado, Nu es una constante: 4,36 (flujo de calor uniforme) o 3,66 (T_{s} constante), y f=64/Re; h=Nuk/D no depende de la velocidad. Y la tercera: en la entrada el perfil se está formando y h es mayor (longitudes de entrada L_{h}≈0,05ReD, L_{t}≈0,05RePrD): se usan Hausen o Sieder–Tate.",
+"_head": "En pocas ideas",
+"_items": [
+"Primero Re=(v_{m}D)/ν: bajo 2300, laminar; sobre 10⁴, turbulento.",
+"En laminar y totalmente desarrollado, Nu es una constante: 4,36 (flujo de calor uniforme) o…",
+"En la entrada el perfil se está formando y h es mayor (longitudes de entrada L_{h}≈0,05ReD…"
+]
 },
 {
 "t": "end",
@@ -1905,6 +2256,14 @@ window.REELS = [
 "d": 6,
 "cap": "Por debajo de unos 2300, es laminar; por encima de unos 4000, es turbulento.",
 "say": "Vamos con flujo en tubería: laminar o turbulento. En una tubería, el régimen depende del número de Reynolds basado en el diámetro. Por debajo de unos 2300, es laminar; por encima de unos 4000, es turbulento."
+},
+{
+"t": "img",
+"src": "reels-img/t8-5.webp",
+"head": "Míralo en la figura",
+"d": 9,
+"cap": "En régimen laminar desarrollado Nu es una constante; en turbulento depende de Re y Pr según la correlación de Dittus–Boelter.",
+"say": "Mira esta figura del tema. En régimen laminar desarrollado Nu es una constante; en turbulento depende de Re y Pr según la correlación de Dittus–Boelter."
 },
 {
 "t": "tex",
@@ -1977,6 +2336,14 @@ window.REELS = [
 "say": "Vamos con método paso a paso · Convección forzada en flujo…."
 },
 {
+"t": "img",
+"src": "reels-img/t8-7.webp",
+"head": "Míralo en la figura",
+"d": 9,
+"cap": "Cambia el caudal y observa el cambio de régimen y la evolución de la temperatura media.",
+"say": "Mira esta figura del tema. Cambia el caudal y observa el cambio de régimen y la evolución de la temperatura media."
+},
+{
 "t": "steps",
 "head": "Paso a paso",
 "items": [
@@ -2025,6 +2392,14 @@ window.REELS = [
 "say": "En un minuto, lo esencial de convección natural. Objetivo: calcular el coeficiente de convección cuando el movimiento lo provoca la propia diferencia de densidades, con los números de Grashof y Rayleigh, y dimensionar una matriz de aletas."
 },
 {
+"t": "img",
+"src": "reels-img/t9-1.webp",
+"head": "Míralo en la figura",
+"d": 9,
+"cap": "Sin ventilador, el calentamiento local reduce la densidad y provoca ascenso; el número de Rayleigh decide si el movimiento es laminar o turbulento.",
+"say": "Mira esta figura del tema. Sin ventilador, el calentamiento local reduce la densidad y provoca ascenso; el número de Rayleigh decide si el movimiento es laminar o turbulento."
+},
+{
 "t": "steps",
 "head": "Paso a paso",
 "items": [
@@ -2065,16 +2440,30 @@ window.REELS = [
 "say": "Vamos con por qué sube el aire caliente. En la convección natural nadie sopla el fluido: se mueve solo porque el fluido caliente junto a la pared es menos denso y flota. La fuerza que lo mueve es el empuje ρ gβΔ T, con β el coeficiente de expansión térmica (para un gas ideal, β=1/T con T en kelvin)."
 },
 {
-"t": "steps",
-"head": "En pocas ideas",
+"t": "img",
+"src": "reels-img/t9-2.webp",
+"head": "Míralo en la figura",
+"d": 9,
+"cap": "Conforme la capa límite crece hacia arriba el movimiento se desordena; el valor crítico del número de Rayleigh marca la transición.",
+"say": "Mira esta figura del tema. Conforme la capa límite crece hacia arriba el movimiento se desordena; el valor crítico del número de Rayleigh marca la transición."
+},
+{
+"t": "mapa",
+"head": "Por qué sube el aire caliente",
 "items": [
-"En la convección natural nadie sopla el fluido: se mueve solo porque el fluido caliente junto…",
-"La fuerza que lo mueve es el empuje ρ gβΔ T, con β el coeficiente de expansión térmica (para…",
-"El número adimensional que decide todo es el de Rayleigh : Ra=(gβΔ TL^{3})/(ν^{2})Pr: la…"
+"En la convección natural nadie sopla el fluido: se mueve solo porque el fluido…",
+"La fuerza que lo mueve es el empuje ρ gβΔ T, con β el coeficiente de expansión…",
+"El número adimensional que decide todo es el de Rayleigh : Ra=(gβΔ…"
 ],
 "d": 11,
 "cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
-"say": "La primera idea es esta: en la convección natural nadie sopla el fluido: se mueve solo porque el fluido caliente junto a la pared es menos denso y flota. La segunda: la fuerza que lo mueve es el empuje ρ gβΔ T, con β el coeficiente de expansión térmica (para un gas ideal, β=1/T con T en kelvin). Y la tercera: el número adimensional que decide todo es el de Rayleigh : Ra=(gβΔ TL^{3})/(ν^{2})Pr: la relación entre el empuje y las fuerzas de frenado (viscosidad y difusión térmica)."
+"say": "La primera idea es esta: en la convección natural nadie sopla el fluido: se mueve solo porque el fluido caliente junto a la pared es menos denso y flota. La segunda: la fuerza que lo mueve es el empuje ρ gβΔ T, con β el coeficiente de expansión térmica (para un gas ideal, β=1/T con T en kelvin). Y la tercera: el número adimensional que decide todo es el de Rayleigh : Ra=(gβΔ TL^{3})/(ν^{2})Pr: la relación entre el empuje y las fuerzas de frenado (viscosidad y difusión térmica).",
+"_head": "En pocas ideas",
+"_items": [
+"En la convección natural nadie sopla el fluido: se mueve solo porque el fluido caliente junto…",
+"La fuerza que lo mueve es el empuje ρ gβΔ T, con β el coeficiente de expansión térmica (para…",
+"El número adimensional que decide todo es el de Rayleigh : Ra=(gβΔ TL^{3})/(ν^{2})Pr: la…"
+]
 },
 {
 "t": "end",
@@ -2104,16 +2493,30 @@ window.REELS = [
 "say": "Vamos con correlaciones: geometría y orientación mandan. La receta es la misma que en forzada, cambiando Re por Ra: propiedades a T_{f}, L_{c} según la geometría (altura de la placa vertical; A_{s}/P en placa horizontal; diámetro en cilindro horizontal), Ra, correlación y h=Nuk/L_{c}. Placa vertical : Churchill–Chu (todo el rango)."
 },
 {
-"t": "steps",
-"head": "En pocas ideas",
+"t": "img",
+"src": "reels-img/t9-3.webp",
+"head": "Míralo en la figura",
+"d": 9,
+"cap": "Aumenta la diferencia de temperatura: sube Ra, engrosa la capa límite y crece h (pero poco).",
+"say": "Mira esta figura del tema. Aumenta la diferencia de temperatura: sube Ra, engrosa la capa límite y crece h (pero poco)."
+},
+{
+"t": "mapa",
+"head": "Correlaciones: geometría y…",
 "items": [
-"La receta es la misma que en forzada, cambiando Re por Ra: propiedades a T_{f}, L_{c} según la…",
+"La receta es la misma que en forzada, cambiando Re por Ra: propiedades a T_{f}…",
 "Placa vertical : Churchill–Chu (todo el rango).",
-"Placa horizontal : caliente hacia arriba (Nu=0,54Ra^{1/4} o 0,15Ra^{1/3}) intercambia mucho…"
+"Placa horizontal : caliente hacia arriba (Nu=0,54Ra^{1/4} o 0,15Ra^{1/3})…"
 ],
 "d": 11,
 "cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
-"say": "La primera idea es esta: la receta es la misma que en forzada, cambiando Re por Ra: propiedades a T_{f}, L_{c} según la geometría (altura de la placa vertical; A_{s}/P en placa horizontal; diámetro en cilindro horizontal), Ra, correlación y h=Nuk/L_{c}. La segunda: placa vertical : Churchill–Chu (todo el rango). Y la tercera: placa horizontal : caliente hacia arriba (Nu=0,54Ra^{1/4} o 0,15Ra^{1/3}) intercambia mucho mejor que caliente hacia abajo (0,27Ra^{1/4}), porque el fluido caliente puede subir libremente."
+"say": "La primera idea es esta: la receta es la misma que en forzada, cambiando Re por Ra: propiedades a T_{f}, L_{c} según la geometría (altura de la placa vertical; A_{s}/P en placa horizontal; diámetro en cilindro horizontal), Ra, correlación y h=Nuk/L_{c}. La segunda: placa vertical : Churchill–Chu (todo el rango). Y la tercera: placa horizontal : caliente hacia arriba (Nu=0,54Ra^{1/4} o 0,15Ra^{1/3}) intercambia mucho mejor que caliente hacia abajo (0,27Ra^{1/4}), porque el fluido caliente puede subir libremente.",
+"_head": "En pocas ideas",
+"_items": [
+"La receta es la misma que en forzada, cambiando Re por Ra: propiedades a T_{f}, L_{c} según la…",
+"Placa vertical : Churchill–Chu (todo el rango).",
+"Placa horizontal : caliente hacia arriba (Nu=0,54Ra^{1/4} o 0,15Ra^{1/3}) intercambia mucho…"
+]
 },
 {
 "t": "end",
@@ -2141,6 +2544,14 @@ window.REELS = [
 "d": 6,
 "cap": "La fuerza que lo mueve es el empuje de flotación, no una bomba.",
 "say": "Vamos con por qué se mueve el fluido. En convección natural, el fluido se mueve porque las zonas calientes son menos densas y suben. La fuerza que lo mueve es el empuje de flotación, no una bomba."
+},
+{
+"t": "img",
+"src": "reels-img/t9-5.webp",
+"head": "Míralo en la figura",
+"d": 9,
+"cap": "Mueve los controles y observa cómo cambia el resultado: es el mismo cálculo que hay que saber hacer a mano con el formulario.",
+"say": "Mira esta figura del tema. Mueve los controles y observa cómo cambia el resultado: es el mismo cálculo que hay que saber hacer a mano con el formulario."
 },
 {
 "t": "tex",
@@ -2250,6 +2661,14 @@ window.REELS = [
 "say": "En un minuto, lo esencial de radiación térmica. Objetivo: manejar el cuerpo negro y las leyes de Planck, Wien y Stefan-Boltzmann, calcular factores de forma y resolver el intercambio entre superficies grises con la analogía de red."
 },
 {
+"t": "img",
+"src": "reels-img/t10-1.webp",
+"head": "Míralo en la figura",
+"d": 9,
+"cap": "Mueve los controles y observa cómo cambia el resultado: es el mismo cálculo que hay que saber hacer a mano con el formulario.",
+"say": "Mira esta figura del tema. Mueve los controles y observa cómo cambia el resultado: es el mismo cálculo que hay que saber hacer a mano con el formulario."
+},
+{
 "t": "steps",
 "head": "Paso a paso",
 "items": [
@@ -2290,16 +2709,22 @@ window.REELS = [
 "say": "Vamos con radiación: todo cuerpo emite, y emite más cuanto más caliente. Todo cuerpo por encima del cero absoluto emite ondas electromagnéticas. Un cuerpo negro (emisor ideal) emite E_{b}=σ T^{4} con σ=5,67·10^{-8} W/m²·K⁴; los cuerpos reales emiten una fracción ε (emisividad, 0–1)."
 },
 {
-"t": "steps",
-"head": "En pocas ideas",
+"t": "mapa",
+"head": "Radiación: todo cuerpo emite, y…",
 "items": [
 "Todo cuerpo por encima del cero absoluto emite ondas electromagnéticas.",
-"Un cuerpo negro (emisor ideal) emite E_{b}=σ T^{4} con σ=5,67·10^{-8} W/m²·K⁴; los cuerpos…",
-"La temperatura decide cuánto (T^{4}) y de qué color : la longitud de onda del máximo es…"
+"Un cuerpo negro (emisor ideal) emite E_{b}=σ T^{4} con σ=5,67·10^{-8} W/m²·K⁴…",
+"La temperatura decide cuánto (T^{4}) y de qué color : la longitud de onda del…"
 ],
 "d": 11,
 "cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
-"say": "La primera idea es esta: todo cuerpo por encima del cero absoluto emite ondas electromagnéticas. La segunda: un cuerpo negro (emisor ideal) emite E_{b}=σ T^{4} con σ=5,67·10^{-8} W/m²·K⁴; los cuerpos reales emiten una fracción ε (emisividad, 0–1). Y la tercera: la temperatura decide cuánto (T^{4}) y de qué color : la longitud de onda del máximo es λ_{max}T=2897,8 µm·K (Wien)."
+"say": "La primera idea es esta: todo cuerpo por encima del cero absoluto emite ondas electromagnéticas. La segunda: un cuerpo negro (emisor ideal) emite E_{b}=σ T^{4} con σ=5,67·10^{-8} W/m²·K⁴; los cuerpos reales emiten una fracción ε (emisividad, 0–1). Y la tercera: la temperatura decide cuánto (T^{4}) y de qué color : la longitud de onda del máximo es λ_{max}T=2897,8 µm·K (Wien).",
+"_head": "En pocas ideas",
+"_items": [
+"Todo cuerpo por encima del cero absoluto emite ondas electromagnéticas.",
+"Un cuerpo negro (emisor ideal) emite E_{b}=σ T^{4} con σ=5,67·10^{-8} W/m²·K⁴; los cuerpos…",
+"La temperatura decide cuánto (T^{4}) y de qué color : la longitud de onda del máximo es…"
+]
 },
 {
 "t": "end",
@@ -2329,16 +2754,30 @@ window.REELS = [
 "say": "Vamos con intercambio entre superficies: factores de forma y resistencias. Dos superficies intercambian calor por radiación según su factor de forma F_{12} (fracción de la radiación de 1 que llega a 2). Reglas: reciprocidad A_{1}F_{12}=A_{2}F_{21}; sumatoria Σ_{j}F_{ij}=1; superficies planas o convexas F_{ii}=0."
 },
 {
-"t": "steps",
-"head": "En pocas ideas",
+"t": "img",
+"src": "reels-img/t10-3.webp",
+"head": "Míralo en la figura",
+"d": 9,
+"cap": "El factor de forma depende solo de la geometría y de la posición relativa; con él se calcula el intercambio neto entre superficies.",
+"say": "Mira esta figura del tema. El factor de forma depende solo de la geometría y de la posición relativa; con él se calcula el intercambio neto entre superficies."
+},
+{
+"t": "mapa",
+"head": "Intercambio entre superficies…",
 "items": [
-"Dos superficies intercambian calor por radiación según su factor de forma F_{12} (fracción de…",
-"Reglas: reciprocidad A_{1}F_{12}=A_{2}F_{21}; sumatoria Σ_{j}F_{ij}=1; superficies planas o…",
-"Para superficies grises se usa la analogía eléctrica: resistencias superficiales (1-ε)/(ε A) y…"
+"Dos superficies intercambian calor por radiación según su factor de forma…",
+"Reglas: reciprocidad A_{1}F_{12}=A_{2}F_{21}; sumatoria Σ_{j}F_{ij}=1…",
+"Para superficies grises se usa la analogía eléctrica: resistencias…"
 ],
 "d": 11,
 "cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
-"say": "La primera idea es esta: dos superficies intercambian calor por radiación según su factor de forma F_{12} (fracción de la radiación de 1 que llega a 2). La segunda: reglas: reciprocidad A_{1}F_{12}=A_{2}F_{21}; sumatoria Σ_{j}F_{ij}=1; superficies planas o convexas F_{ii}=0. Y la tercera: para superficies grises se usa la analogía eléctrica: resistencias superficiales (1-ε)/(ε A) y resistencia espacial 1/(AF_{12}), con la «tensión» E_{b}=σ T^{4}."
+"say": "La primera idea es esta: dos superficies intercambian calor por radiación según su factor de forma F_{12} (fracción de la radiación de 1 que llega a 2). La segunda: reglas: reciprocidad A_{1}F_{12}=A_{2}F_{21}; sumatoria Σ_{j}F_{ij}=1; superficies planas o convexas F_{ii}=0. Y la tercera: para superficies grises se usa la analogía eléctrica: resistencias superficiales (1-ε)/(ε A) y resistencia espacial 1/(AF_{12}), con la «tensión» E_{b}=σ T^{4}.",
+"_head": "En pocas ideas",
+"_items": [
+"Dos superficies intercambian calor por radiación según su factor de forma F_{12} (fracción de…",
+"Reglas: reciprocidad A_{1}F_{12}=A_{2}F_{21}; sumatoria Σ_{j}F_{ij}=1; superficies planas o…",
+"Para superficies grises se usa la analogía eléctrica: resistencias superficiales (1-ε)/(ε A) y…"
+]
 },
 {
 "t": "end",
@@ -2366,6 +2805,14 @@ window.REELS = [
 "d": 6,
 "cap": "Su emisión sigue la ley de Stefan-Boltzmann.",
 "say": "Vamos con radiación de cuerpo negro. Un cuerpo negro absorbe toda la radiación que recibe y emite la máxima posible a cada temperatura. Su emisión sigue la ley de Stefan-Boltzmann."
+},
+{
+"t": "img",
+"src": "reels-img/t10-5.webp",
+"head": "Míralo en la figura",
+"d": 9,
+"cap": "La emisión total crece con T⁴ y el pico del espectro se desplaza hacia longitudes de onda menores a medida que sube la temperatura.",
+"say": "Mira esta figura del tema. La emisión total crece con T⁴ y el pico del espectro se desplaza hacia longitudes de onda menores a medida que sube la temperatura."
 },
 {
 "t": "tex",
@@ -2427,8 +2874,8 @@ window.REELS = [
 "say": "Vamos con radiación con gas de paso. Con gases que absorben, la radiación se atenúa en su camino. Los gases más activos son el vapor de agua y el CO_{2}."
 },
 {
-"t": "steps",
-"head": "En pocas ideas",
+"t": "mapa",
+"head": "Radiación con gas de paso",
 "items": [
 "Con gases que absorben, la radiación se atenúa en su camino.",
 "Los gases más activos son el vapor de agua y el CO_{2}.",
@@ -2436,7 +2883,13 @@ window.REELS = [
 ],
 "d": 11,
 "cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
-"say": "La primera idea es esta: con gases que absorben, la radiación se atenúa en su camino. La segunda: los gases más activos son el vapor de agua y el CO_{2}. Y la tercera: su estudio es importante para hornos y combustión."
+"say": "La primera idea es esta: con gases que absorben, la radiación se atenúa en su camino. La segunda: los gases más activos son el vapor de agua y el CO_{2}. Y la tercera: su estudio es importante para hornos y combustión.",
+"_head": "En pocas ideas",
+"_items": [
+"Con gases que absorben, la radiación se atenúa en su camino.",
+"Los gases más activos son el vapor de agua y el CO_{2}.",
+"Su estudio es importante para hornos y combustión."
+]
 },
 {
 "t": "end",
@@ -2464,6 +2917,14 @@ window.REELS = [
 "d": 6,
 "cap": "",
 "say": "Vamos con método paso a paso · Radiación térmica."
+},
+{
+"t": "img",
+"src": "reels-img/t10-8.webp",
+"head": "Míralo en la figura",
+"d": 9,
+"cap": "Cambia las emisividades y las temperaturas: el flujo depende de \\(T^4\\) y de las resistencias superficiales.",
+"say": "Mira esta figura del tema. Cambia las emisividades y las temperaturas: el flujo depende de \\(T^4\\) y de las resistencias superficiales."
 },
 {
 "t": "steps",
@@ -2514,6 +2975,14 @@ window.REELS = [
 "say": "En un minuto, lo esencial de intercambiadores de calor. Objetivo: clasificar los intercambiadores, calcular el coeficiente global U y resolver con los métodos de la diferencia media logarítmica (LMTD) y de la eficiencia-NTU."
 },
 {
+"t": "img",
+"src": "reels-img/t11-1.webp",
+"head": "Míralo en la figura",
+"d": 9,
+"cap": "En contracorriente la diferencia de temperaturas se mantiene más uniforme y el intercambio es más eficaz que en paralelo.",
+"say": "Mira esta figura del tema. En contracorriente la diferencia de temperaturas se mantiene más uniforme y el intercambio es más eficaz que en paralelo."
+},
+{
 "t": "steps",
 "head": "Paso a paso",
 "items": [
@@ -2554,16 +3023,30 @@ window.REELS = [
 "say": "Vamos con un intercambiador es dos fluidos separados por una pared. En un intercambiador, un fluido caliente cede calor a otro frío a través de una pared. El calor total sale de un balance de energía en cada corriente, ′Q=′m_{h}c_{p,h}(T_{h,e}-T_{h,s})=′m_{c}c_{p,c}(T_{c,s}-T_{c,e}), y también del coeficiente global U: ′Q=UAΔ T_{lm}."
 },
 {
-"t": "steps",
-"head": "En pocas ideas",
+"t": "img",
+"src": "reels-img/t11-2.webp",
+"head": "Míralo en la figura",
+"d": 9,
+"cap": "Sube el paso: se calculan ΔT₁, ΔT₂, la ΔT_ml y el área necesaria; se compara con flujo paralelo.",
+"say": "Mira esta figura del tema. Sube el paso: se calculan ΔT₁, ΔT₂, la ΔT_ml y el área necesaria; se compara con flujo paralelo."
+},
+{
+"t": "mapa",
+"head": "Un intercambiador es dos…",
 "items": [
-"En un intercambiador, un fluido caliente cede calor a otro frío a través de una pared.",
+"En un intercambiador, un fluido caliente cede calor a otro frío a través de una…",
 "El calor total sale de un balance de energía en cada corriente…",
-"U combina las resistencias en serie (convección interior, pared, convección exterior y…"
+"U combina las resistencias en serie (convección interior, pared, convección…"
 ],
 "d": 11,
 "cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
-"say": "La primera idea es esta: en un intercambiador, un fluido caliente cede calor a otro frío a través de una pared. La segunda: el calor total sale de un balance de energía en cada corriente, ′Q=′m_{h}c_{p,h}(T_{h,e}-T_{h,s})=′m_{c}c_{p,c}(T_{c,s}-T_{c,e}), y también del coeficiente global U: ′Q=UAΔ T_{lm}. Y la tercera: U combina las resistencias en serie (convección interior, pared, convección exterior y posibles ensuciamientos): 1/UA=Σ R."
+"say": "La primera idea es esta: en un intercambiador, un fluido caliente cede calor a otro frío a través de una pared. La segunda: el calor total sale de un balance de energía en cada corriente, ′Q=′m_{h}c_{p,h}(T_{h,e}-T_{h,s})=′m_{c}c_{p,c}(T_{c,s}-T_{c,e}), y también del coeficiente global U: ′Q=UAΔ T_{lm}. Y la tercera: U combina las resistencias en serie (convección interior, pared, convección exterior y posibles ensuciamientos): 1/UA=Σ R.",
+"_head": "En pocas ideas",
+"_items": [
+"En un intercambiador, un fluido caliente cede calor a otro frío a través de una pared.",
+"El calor total sale de un balance de energía en cada corriente…",
+"U combina las resistencias en serie (convección interior, pared, convección exterior y…"
+]
 },
 {
 "t": "end",
@@ -2593,16 +3076,30 @@ window.REELS = [
 "say": "Vamos con método LMTD frente a método NTU. Si conoces las cuatro temperaturas, el método LMTD da el área directamente. Las temperaturas de salida salen de los balances."
 },
 {
-"t": "steps",
-"head": "En pocas ideas",
+"t": "img",
+"src": "reels-img/t11-3.webp",
+"head": "Míralo en la figura",
+"d": 9,
+"cap": "Cambia el tipo de flujo y el área: compara las temperaturas de salida y la eficacia.",
+"say": "Mira esta figura del tema. Cambia el tipo de flujo y el área: compara las temperaturas de salida y la eficacia."
+},
+{
+"t": "mapa",
+"head": "Método LMTD frente a método NTU",
 "items": [
 "Si conoces las cuatro temperaturas, el método LMTD da el área directamente.",
-"Si te dan el equipo (UA) y las entradas, y quieres las salidas, usa el método NTU–eficacia…",
+"Si te dan el equipo (UA) y las entradas, y quieres las salidas, usa el método…",
 "Las temperaturas de salida salen de los balances."
 ],
 "d": 11,
 "cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
-"say": "La primera idea es esta: si conoces las cuatro temperaturas, el método LMTD da el área directamente. La segunda: si te dan el equipo (UA) y las entradas, y quieres las salidas, usa el método NTU–eficacia (sin iterar): calcula C=′mc_{p} de cada corriente, C_{min}, C_{r}=C_{min}/C_{max} y NTU=UA/C_{min}; la eficacia ε (de tablas o fórmulas: en contracorriente ε=(1-e^{-NTU(1-C_{r})})/(1-C_{r}e^{-NTU(1-C_{r})})) y ′Q=εC_{min}(T_{h,e}-T_{c,e}), el máximo posible multiplicado por la eficacia. Y la tercera: las temperaturas de salida salen de los balances."
+"say": "La primera idea es esta: si conoces las cuatro temperaturas, el método LMTD da el área directamente. La segunda: si te dan el equipo (UA) y las entradas, y quieres las salidas, usa el método NTU–eficacia (sin iterar): calcula C=′mc_{p} de cada corriente, C_{min}, C_{r}=C_{min}/C_{max} y NTU=UA/C_{min}; la eficacia ε (de tablas o fórmulas: en contracorriente ε=(1-e^{-NTU(1-C_{r})})/(1-C_{r}e^{-NTU(1-C_{r})})) y ′Q=εC_{min}(T_{h,e}-T_{c,e}), el máximo posible multiplicado por la eficacia. Y la tercera: las temperaturas de salida salen de los balances.",
+"_head": "En pocas ideas",
+"_items": [
+"Si conoces las cuatro temperaturas, el método LMTD da el área directamente.",
+"Si te dan el equipo (UA) y las entradas, y quieres las salidas, usa el método NTU–eficacia…",
+"Las temperaturas de salida salen de los balances."
+]
 },
 {
 "t": "end",
@@ -2630,6 +3127,14 @@ window.REELS = [
 "d": 6,
 "cap": "Pueden ser de tubos y carcasa, de placas, o de flujo cruzado.",
 "say": "Vamos con qué es un intercambiador. Un intercambiador transfiere calor entre dos fluidos sin mezclarlos. Pueden ser de tubos y carcasa, de placas, o de flujo cruzado."
+},
+{
+"t": "img",
+"src": "reels-img/t11-5.webp",
+"head": "Míralo en la figura",
+"d": 9,
+"cap": "Mueve los controles y observa cómo cambia el resultado: es el mismo cálculo que hay que saber hacer a mano con el formulario.",
+"say": "Mira esta figura del tema. Mueve los controles y observa cómo cambia el resultado: es el mismo cálculo que hay que saber hacer a mano con el formulario."
 },
 {
 "t": "tex",
@@ -2689,6 +3194,14 @@ window.REELS = [
 "d": 6,
 "cap": "Cuando se conocen las temperaturas de entrada, pero no las de salida, se usa la efectividad ε y el número de unidades de transferencia NUT=UA/C_{min}.",
 "say": "Vamos con método de la efectividad-NUT. Cuando se conocen las temperaturas de entrada, pero no las de salida, se usa la efectividad ε y el número de unidades de transferencia NUT=UA/C_{min}. Es más cómodo que la diferencia logarítmica."
+},
+{
+"t": "img",
+"src": "reels-img/t11-6.webp",
+"head": "Míralo en la figura",
+"d": 9,
+"cap": "La efectividad crece con el número de unidades de transferencia pero con rendimientos decrecientes; depende también de la relación de capacidades.",
+"say": "Mira esta figura del tema. La efectividad crece con el número de unidades de transferencia pero con rendimientos decrecientes; depende también de la relación de capacidades."
 },
 {
 "t": "tex",
@@ -2778,16 +3291,22 @@ window.REELS = [
 "say": "Vamos con intercambiador de calor: área con la media logarítmica. El dimensionado térmico de un intercambiador usa la diferencia de temperaturas media logarítmica entre los fluidos. Vídeos para aprender y practicar."
 },
 {
-"t": "steps",
-"head": "En pocas ideas",
+"t": "mapa",
+"head": "Intercambiador de calor: área…",
 "items": [
-"El dimensionado térmico de un intercambiador usa la diferencia de temperaturas media…",
+"El dimensionado térmico de un intercambiador usa la diferencia de temperaturas…",
 "Vídeos para aprender y practicar",
-"Vídeos de YouTube de distintos canales que explican el mismo tema o resuelven ejercicios…"
+"Vídeos de YouTube de distintos canales que explican el mismo tema o resuelven…"
 ],
 "d": 11,
 "cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
-"say": "La primera idea es esta: el dimensionado térmico de un intercambiador usa la diferencia de temperaturas media logarítmica entre los fluidos. La segunda: vídeos para aprender y practicar. Y la tercera: vídeos de YouTube de distintos canales que explican el mismo tema o resuelven ejercicios parecidos paso a paso."
+"say": "La primera idea es esta: el dimensionado térmico de un intercambiador usa la diferencia de temperaturas media logarítmica entre los fluidos. La segunda: vídeos para aprender y practicar. Y la tercera: vídeos de YouTube de distintos canales que explican el mismo tema o resuelven ejercicios parecidos paso a paso.",
+"_head": "En pocas ideas",
+"_items": [
+"El dimensionado térmico de un intercambiador usa la diferencia de temperaturas media…",
+"Vídeos para aprender y practicar",
+"Vídeos de YouTube de distintos canales que explican el mismo tema o resuelven ejercicios…"
+]
 },
 {
 "t": "end",
