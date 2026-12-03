@@ -123,7 +123,8 @@ details.fold>summary::-webkit-details-marker{display:none}
 details.fold>summary{flex-wrap:wrap}details.fold>summary small{font-weight:400;color:var(--muted);font-size:.85em}@media (max-width:600px){details.fold>summary small{flex-basis:100%}}
 details.fold>.fold-in{padding:0 16px 14px}
 @media print{details.fold>.fold-in{display:block!important}}
-</style></head>
+</style><style id="nota-css">table.nota td.sym{white-space:nowrap;font-size:1.05em;background:color-mix(in srgb,var(--tc,var(--accent)) 8%,transparent)}table.nota td:nth-child(2){color:var(--muted);font-style:italic}.nota-ir{margin:6px 0 18px;text-align:right}.nota-ir a{font-weight:600}details.simb>summary .sx{font-size:.8em;padding:2px 8px;border-radius:999px;background:color-mix(in srgb,var(--tc,var(--accent)) 15%,transparent)}.nota-sum{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:8px;margin:10px 0 18px}.nota-sum a{display:block;border:1px solid var(--line);border-radius:10px;padding:9px 12px;text-decoration:none;background:var(--surface)}.nota-sum a small{display:block;color:var(--muted)}</style>
+</head>
 <body>
 <div class="hub-bar" style="max-width:1180px;margin:0 auto;padding:10px 16px 0"><a href="https://helionacon-ui.github.io/GIEIA-UPCT/" style="display:inline-flex;align-items:center;gap:6px;font:600 13.5px/1 system-ui,sans-serif;padding:8px 12px;border-radius:999px;border:1px solid var(--line);background:var(--surface);color:var(--fg);text-decoration:none">← Todas las guías GIEyA</a><p class="fecha" style="margin:6px 0 0;max-width:none;font:13px/1.45 system-ui,sans-serif;color:var(--muted)">Datos tomados del curso <time datetime="2022-09">2022/23</time> (transparencias de los once temas, formulario oficial, prácticas, seminarios y exámenes de 2012 a 2022) · página creada en noviembre de 2026</p></div>
 <div class="crumb"><a href="index.html">Transmisión del Calor</a><span class="sep">›</span><span>Conducción</span><span class="sep">›</span><span>T1 · Los tres mecanismos y el balance de energía</span></div><a aria-label="Volver arriba" class="totop" href="#top" id="totop">↑</a>
@@ -134,6 +135,7 @@ details.fold>.fold-in{padding:0 16px 14px}
 <a href="plan.html" style="--tc:var(--c0)">Cómo es la evaluación</a>
 <a href="index.html#progreso" style="--tc:var(--c0)">Tu progreso</a>
 <div class="grp">Conducción</div>
+<a href="notacion.html" style="--tc:var(--c0)">T0 Notación y símbolos</a>
 <a aria-current="page" class="cur" href="tema-01.html" style="--tc:var(--c2)">T1 Los tres mecanismos y el balance de energía</a>
 <a href="tema-02.html" style="--tc:var(--c3)">T2 La ecuación general de la conducción</a>
 <a href="tema-03.html" style="--tc:var(--c4)">T3 Conducción unidimensional permanente y aletas</a>
@@ -164,6 +166,25 @@ details.fold>.fold-in{padding:0 16px 14px}
 <main>
 <section class="sec tema" style="--tc:var(--c2);--tcs:var(--c2s)">
 <div class="sh"><span aria-hidden="true" class="badge">1</span><div class="shx"><p class="kick">Conducción · Tema 1</p><h2 id="t1">Los tres mecanismos y el balance de energía</h2><div class="tags"><span class="tag">Conducción</span><span class="tag">Conducción</span></div></div></div><div class="min1"><p class="ft">Lo esencial en 1 minuto</p><ul><li><b>Tres formas de mover calor, tres leyes:</b> El calor pasa de caliente a frío por tres mecanismos distintos y cada uno tiene su ley: conducción (por el material, sin que este se mueva): Fourier…</li><li><b>El balance de energía: lo primero que se escribe:</b> Todos los problemas empiezan igual: dibuja el sistema, escribe qué entra, qué sale y qué se acumula, ′E<sub>ent</sub>-′E<sub>sal</sub>+′E<sub>gen</sub>=dE/dt.</li><li><b>Fórmulas que hay que saber localizar:</b> Fourier (conducción): ′q<sub>n</sub>=-k(∂ T)/(∂ n) [W/m<sup>2</sup>]; en una pared plana ′Q=kA(T<sub>1</sub>-T<sub>2</sub>)/L.</li></ul><div class="go"><a href="reels.html#r-t1-1">▶ Reels del tema →</a></div></div>
+<details class="fold simb" id="simbolos-t01"><summary><span class="sx">Aa</span>Símbolos de este tema <small>cómo se lee cada uno · 14 símbolos</small></summary><div class="fold-in">
+<div class="tw"><table class="nota"><thead><tr><th>Símbolo</th><th>Cómo se lee</th><th>Qué significa</th></tr></thead><tbody>
+<tr><td class="sym">\(\dot Q\)</td><td>«cu punto»</td><td>Potencia térmica: calor por unidad de tiempo (W).</td></tr>
+<tr><td class="sym">\(\dot q\)</td><td>«cu punto»</td><td>Flujo de calor por unidad de área (W/m²).</td></tr>
+<tr><td class="sym">\(k\)</td><td>«ka»</td><td>Conductividad térmica (W/(m·K)).</td></tr>
+<tr><td class="sym">\(h\)</td><td>«hache»</td><td>Coeficiente de convección (W/(m²·K)).</td></tr>
+<tr><td class="sym">\(T_s\)</td><td>«te sub ese»</td><td>Temperatura de la superficie.</td></tr>
+<tr><td class="sym">\(T_\infty\)</td><td>«te sub infty»</td><td>Temperatura del fluido lejos de la superficie.</td></tr>
+<tr><td class="sym">\(L\)</td><td>«ele»</td><td>Espesor o longitud.</td></tr>
+<tr><td class="sym">\(A_s\)</td><td>«a mayúscula sub ese»</td><td>Área de la superficie.</td></tr>
+<tr><td class="sym">\(\frac{d}{dx}\)</td><td>«de de equis»</td><td>Derivada respecto a \(x\): ritmo de cambio.</td></tr>
+<tr><td class="sym">\(\partial\)</td><td>«de parcial (de redonda)»</td><td>Derivada parcial: derivas respecto a una variable dejando las otras fijas.</td></tr>
+<tr><td class="sym">\(\nabla\)</td><td>«nabla»</td><td>Nabla: el vector de derivadas parciales \((\partial_x,\partial_y,\partial_z)\). Aplicado a una función da el gradiente.</td></tr>
+<tr><td class="sym">\(\dot x\)</td><td>«equis punto»</td><td>Punto encima: derivada respecto al tiempo (\(\dot x=dx/dt\)) o, en un caudal, «por unidad de tiempo».</td></tr>
+<tr><td class="sym">\(\Delta\)</td><td>«incremento de…»</td><td>Incremento: valor final menos valor inicial.</td></tr>
+<tr><td class="sym">\(\Rightarrow\)</td><td>«implica» / «entonces»</td><td>Implica: si pasa lo de la izquierda, pasa lo de la derecha.</td></tr>
+</tbody></table></div>
+<p class="nota-ir"><a href="notacion.html#n-01">Notación de toda la asignatura →</a></p></div></details>
+
 <details class="fold"><summary>Explicación desde cero <small>para empezar el tema</small></summary><div class="fold-in"><div class="zero"><p class="ft">Desde cero</p><p class="obj"><b>Objetivo:</b> distinguir conducción, convección y radiación, saber con qué ley se calcula cada uno y plantear un balance de energía con los tres a la vez.</p><ul>
 <li>La transmisión de calor estudia <b>a qué velocidad</b> se transfiere la energía por una diferencia de temperatura. La termodinámica dice cuánta energía hay; la transmisión de calor, cuánto tiempo tarda.</li>
 <li><b>Conducción:</b> transporte por contacto directo entre partículas, sin movimiento macroscópico. Es el único mecanismo dentro de un sólido opaco.</li>

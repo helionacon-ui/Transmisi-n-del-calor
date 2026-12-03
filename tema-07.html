@@ -123,7 +123,8 @@ details.fold>summary::-webkit-details-marker{display:none}
 details.fold>summary{flex-wrap:wrap}details.fold>summary small{font-weight:400;color:var(--muted);font-size:.85em}@media (max-width:600px){details.fold>summary small{flex-basis:100%}}
 details.fold>.fold-in{padding:0 16px 14px}
 @media print{details.fold>.fold-in{display:block!important}}
-</style></head>
+</style><style id="nota-css">table.nota td.sym{white-space:nowrap;font-size:1.05em;background:color-mix(in srgb,var(--tc,var(--accent)) 8%,transparent)}table.nota td:nth-child(2){color:var(--muted);font-style:italic}.nota-ir{margin:6px 0 18px;text-align:right}.nota-ir a{font-weight:600}details.simb>summary .sx{font-size:.8em;padding:2px 8px;border-radius:999px;background:color-mix(in srgb,var(--tc,var(--accent)) 15%,transparent)}.nota-sum{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:8px;margin:10px 0 18px}.nota-sum a{display:block;border:1px solid var(--line);border-radius:10px;padding:9px 12px;text-decoration:none;background:var(--surface)}.nota-sum a small{display:block;color:var(--muted)}</style>
+</head>
 <body>
 <div class="hub-bar" style="max-width:1180px;margin:0 auto;padding:10px 16px 0"><a href="https://helionacon-ui.github.io/GIEIA-UPCT/" style="display:inline-flex;align-items:center;gap:6px;font:600 13.5px/1 system-ui,sans-serif;padding:8px 12px;border-radius:999px;border:1px solid var(--line);background:var(--surface);color:var(--fg);text-decoration:none">← Todas las guías GIEyA</a><p class="fecha" style="margin:6px 0 0;max-width:none;font:13px/1.45 system-ui,sans-serif;color:var(--muted)">Datos tomados del curso <time datetime="2022-09">2022/23</time> (transparencias de los once temas, formulario oficial, prácticas, seminarios y exámenes de 2012 a 2022) · página creada en noviembre de 2026</p></div>
 <div class="crumb"><a href="index.html">Transmisión del Calor</a><span class="sep">›</span><span>Convección, radiación e intercambiadores</span><span class="sep">›</span><span>T7 · Convección forzada en flujo externo</span></div><a aria-label="Volver arriba" class="totop" href="#top" id="totop">↑</a>
@@ -134,6 +135,7 @@ details.fold>.fold-in{padding:0 16px 14px}
 <a href="plan.html" style="--tc:var(--c0)">Cómo es la evaluación</a>
 <a href="index.html#progreso" style="--tc:var(--c0)">Tu progreso</a>
 <div class="grp">Conducción</div>
+<a href="notacion.html" style="--tc:var(--c0)">T0 Notación y símbolos</a>
 <a href="tema-01.html" style="--tc:var(--c2)">T1 Los tres mecanismos y el balance de energía</a>
 <a href="tema-02.html" style="--tc:var(--c3)">T2 La ecuación general de la conducción</a>
 <a href="tema-03.html" style="--tc:var(--c4)">T3 Conducción unidimensional permanente y aletas</a>
@@ -164,6 +166,27 @@ details.fold>.fold-in{padding:0 16px 14px}
 <main>
 <section class="sec tema" style="--tc:var(--c8);--tcs:var(--c8s)">
 <div class="sh"><span aria-hidden="true" class="badge">7</span><div class="shx"><p class="kick">Convección, radiación e intercambiadores · Tema 7</p><h2 id="t7">Convección forzada en flujo externo</h2><div class="tags"><span class="tag">Convección, radiación e intercambiadores</span><span class="tag">Convección</span></div></div></div><div class="min1"><p class="ft">Lo esencial en 1 minuto</p><ul><li><b>Convección forzada externa: receta de cuatro pasos:</b> Los problemas de flujo externo (placa, cilindro, esfera, banco de tubos) siempre se resuelven igual: (1) calcula T<sub>f</sub> y busca ν, k, Pr a esa…</li><li><b>Las correlaciones más frecuentes:</b> Placa plana: laminar (Re<sub>L</sub>&lt;5·10<sup>5</sup>) Nu<sub>L</sub>=0,664Re<sub>L</sub><sup>1/2</sup>Pr<sup>1/3</sup>; mixta (Re<sub>L</sub>&gt;5·10<sup>5</sup>) Nu<sub>L</sub>=(0,037Re<sub>L</sub><sup>4/5</sup>-871)Pr<sup>1/3</sup>.</li><li><b>Flujo externo sobre una placa plana:</b> Al circular un fluido sobre una placa, el número de Nusselt sigue correlaciones distintas en régimen laminar y turbulento.</li><li><b>Fórmulas que hay que saber localizar:</b> Placa laminar (Re&lt;5·10<sup>5</sup>): δ=5x/(Re<sub>x</sub><sup>1/2</sup>) · δ<sub>t</sub>=5x/(Pr<sup>1/3</sup>Re<sub>x</sub><sup>1/2</sup>) · Nu<sub>x</sub>=0,332Pr<sup>1/3</sup>Re<sub>x</sub><sup>1/2</sup> ·…</li></ul><div class="go"><a href="reels.html#r-t7-1">▶ Reels del tema →</a></div></div>
+<details class="fold simb" id="simbolos-t07"><summary><span class="sx">Aa</span>Símbolos de este tema <small>cómo se lee cada uno · 16 símbolos</small></summary><div class="fold-in">
+<div class="tw"><table class="nota"><thead><tr><th>Símbolo</th><th>Cómo se lee</th><th>Qué significa</th></tr></thead><tbody>
+<tr><td class="sym">\(\dot Q\)</td><td>«cu punto»</td><td>Potencia térmica: calor por unidad de tiempo (W).</td></tr>
+<tr><td class="sym">\(k\)</td><td>«ka»</td><td>Conductividad térmica (W/(m·K)).</td></tr>
+<tr><td class="sym">\(h\)</td><td>«hache»</td><td>Coeficiente de convección (W/(m²·K)).</td></tr>
+<tr><td class="sym">\(T_s\)</td><td>«te sub ese»</td><td>Temperatura de la superficie.</td></tr>
+<tr><td class="sym">\(T_\infty\)</td><td>«te sub infty»</td><td>Temperatura del fluido lejos de la superficie.</td></tr>
+<tr><td class="sym">\(L\)</td><td>«ele»</td><td>Espesor o longitud.</td></tr>
+<tr><td class="sym">\(A_s\)</td><td>«a mayúscula sub ese»</td><td>Área de la superficie.</td></tr>
+<tr><td class="sym">\(\nu\)</td><td>«nu»</td><td>Viscosidad cinemática.</td></tr>
+<tr><td class="sym">\(\mathrm{Nu}\)</td><td>«Nusselt»</td><td>Número de Nusselt, \(hL/k\).</td></tr>
+<tr><td class="sym">\(\mathrm{Re}\)</td><td>«Reynolds»</td><td>Número de Reynolds.</td></tr>
+<tr><td class="sym">\(\mathrm{Pr}\)</td><td>«Prandtl»</td><td>Número de Prandtl.</td></tr>
+<tr><td class="sym">\(\dot x\)</td><td>«equis punto»</td><td>Punto encima: derivada respecto al tiempo (\(\dot x=dx/dt\)) o, en un caudal, «por unidad de tiempo».</td></tr>
+<tr><td class="sym">\(\Delta\)</td><td>«incremento de…»</td><td>Incremento: valor final menos valor inicial.</td></tr>
+<tr><td class="sym">\(\Rightarrow\)</td><td>«implica» / «entonces»</td><td>Implica: si pasa lo de la izquierda, pasa lo de la derecha.</td></tr>
+<tr><td class="sym">\(\ln\)</td><td>«logaritmo neperiano»</td><td>Logaritmo neperiano (base \(e\)).</td></tr>
+<tr><td class="sym">\(\bar x\)</td><td>«equis barra»</td><td>Raya encima: según la asignatura, media, conjugado, negación o fasor.</td></tr>
+</tbody></table></div>
+<p class="nota-ir"><a href="notacion.html#n-07">Notación de toda la asignatura →</a></p></div></details>
+
 <details class="fold"><summary>Explicación desde cero <small>para empezar el tema</small></summary><div class="fold-in"><div class="zero"><p class="ft">Desde cero</p><p class="obj"><b>Objetivo:</b> calcular el coeficiente de convección sobre placas planas, cilindros, esferas y bancos de tubos, eligiendo la correlación correcta y comprobando su rango.</p><ul>
 <li>En <b>placa plana</b>, el flujo empieza laminar y transiciona hacia \(Re_x\approx5\cdot10^5\). Antes y después se usan correlaciones distintas; si la placa cruza la transición, hay que usar la mixta.</li>
 <li>El coeficiente local \(h_x\) <b>disminuye</b> al avanzar: la capa límite crece y aísla. El valor medio \(\bar h\) de una placa laminar es exactamente <b>el doble</b> del local en el extremo.</li>

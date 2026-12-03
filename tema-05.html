@@ -123,7 +123,8 @@ details.fold>summary::-webkit-details-marker{display:none}
 details.fold>summary{flex-wrap:wrap}details.fold>summary small{font-weight:400;color:var(--muted);font-size:.85em}@media (max-width:600px){details.fold>summary small{flex-basis:100%}}
 details.fold>.fold-in{padding:0 16px 14px}
 @media print{details.fold>.fold-in{display:block!important}}
-</style></head>
+</style><style id="nota-css">table.nota td.sym{white-space:nowrap;font-size:1.05em;background:color-mix(in srgb,var(--tc,var(--accent)) 8%,transparent)}table.nota td:nth-child(2){color:var(--muted);font-style:italic}.nota-ir{margin:6px 0 18px;text-align:right}.nota-ir a{font-weight:600}details.simb>summary .sx{font-size:.8em;padding:2px 8px;border-radius:999px;background:color-mix(in srgb,var(--tc,var(--accent)) 15%,transparent)}.nota-sum{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:8px;margin:10px 0 18px}.nota-sum a{display:block;border:1px solid var(--line);border-radius:10px;padding:9px 12px;text-decoration:none;background:var(--surface)}.nota-sum a small{display:block;color:var(--muted)}</style>
+</head>
 <body>
 <div class="hub-bar" style="max-width:1180px;margin:0 auto;padding:10px 16px 0"><a href="https://helionacon-ui.github.io/GIEIA-UPCT/" style="display:inline-flex;align-items:center;gap:6px;font:600 13.5px/1 system-ui,sans-serif;padding:8px 12px;border-radius:999px;border:1px solid var(--line);background:var(--surface);color:var(--fg);text-decoration:none">← Todas las guías GIEyA</a><p class="fecha" style="margin:6px 0 0;max-width:none;font:13px/1.45 system-ui,sans-serif;color:var(--muted)">Datos tomados del curso <time datetime="2022-09">2022/23</time> (transparencias de los once temas, formulario oficial, prácticas, seminarios y exámenes de 2012 a 2022) · página creada en noviembre de 2026</p></div>
 <div class="crumb"><a href="index.html">Transmisión del Calor</a><span class="sep">›</span><span>Conducción</span><span class="sep">›</span><span>T5 · Conducción en régimen transitorio</span></div><a aria-label="Volver arriba" class="totop" href="#top" id="totop">↑</a>
@@ -134,6 +135,7 @@ details.fold>.fold-in{padding:0 16px 14px}
 <a href="plan.html" style="--tc:var(--c0)">Cómo es la evaluación</a>
 <a href="index.html#progreso" style="--tc:var(--c0)">Tu progreso</a>
 <div class="grp">Conducción</div>
+<a href="notacion.html" style="--tc:var(--c0)">T0 Notación y símbolos</a>
 <a href="tema-01.html" style="--tc:var(--c2)">T1 Los tres mecanismos y el balance de energía</a>
 <a href="tema-02.html" style="--tc:var(--c3)">T2 La ecuación general de la conducción</a>
 <a href="tema-03.html" style="--tc:var(--c4)">T3 Conducción unidimensional permanente y aletas</a>
@@ -164,6 +166,27 @@ details.fold>.fold-in{padding:0 16px 14px}
 <main>
 <section class="sec tema" style="--tc:var(--c6);--tcs:var(--c6s)">
 <div class="sh"><span aria-hidden="true" class="badge">5</span><div class="shx"><p class="kick">Conducción · Tema 5</p><h2 id="t5">Conducción en régimen transitorio</h2><div class="tags"><span class="tag">Conducción</span><span class="tag">Conducción</span></div></div></div><div class="min1"><p class="ft">Lo esencial en 1 minuto</p><ul><li><b>El número de Biot decide cómo se resuelve:</b> Un cuerpo caliente que se enfría tiene dos «resistencias»: la interna (conducción dentro del sólido, L<sub>c</sub>/k) y la externa (convección, 1/h).</li><li><b>Si el Biot es grande: Fourier, un término y semiinfinito:</b> Si Bi&gt;0,1 hay gradientes dentro del cuerpo y hay que usar la solución completa.</li><li><b>Régimen transitorio: la capacidad térmica:</b> Cuando un cuerpo se calienta o enfría, almacena o cede energía.</li><li><b>Fórmulas que hay que saber localizar:</b> Biot: Bi=(hL<sub>c</sub>)/k, con L<sub>c</sub>=V/A<sub>s</sub> para el criterio (pared L, cilindro r<sub>0</sub>/2, esfera r<sub>0</sub>/3).</li><li><b>Enfriamiento por capacidad concentrada:</b> Si Bi &lt; 0,1 la temperatura es uniforme y el enfriamiento es exponencial con constante de tiempo τ.</li></ul><div class="go"><a href="reels.html#r-t5-1">▶ Reels del tema →</a></div></div>
+<details class="fold simb" id="simbolos-t05"><summary><span class="sx">Aa</span>Símbolos de este tema <small>cómo se lee cada uno · 16 símbolos</small></summary><div class="fold-in">
+<div class="tw"><table class="nota"><thead><tr><th>Símbolo</th><th>Cómo se lee</th><th>Qué significa</th></tr></thead><tbody>
+<tr><td class="sym">\(k\)</td><td>«ka»</td><td>Conductividad térmica (W/(m·K)).</td></tr>
+<tr><td class="sym">\(h\)</td><td>«hache»</td><td>Coeficiente de convección (W/(m²·K)).</td></tr>
+<tr><td class="sym">\(T_s\)</td><td>«te sub ese»</td><td>Temperatura de la superficie.</td></tr>
+<tr><td class="sym">\(T_\infty\)</td><td>«te sub infty»</td><td>Temperatura del fluido lejos de la superficie.</td></tr>
+<tr><td class="sym">\(T_i\)</td><td>«te sub i»</td><td>Temperatura inicial.</td></tr>
+<tr><td class="sym">\(L\)</td><td>«ele»</td><td>Espesor o longitud.</td></tr>
+<tr><td class="sym">\(L_c\)</td><td>«ele sub ce»</td><td>Longitud característica, \(V/A_s\).</td></tr>
+<tr><td class="sym">\(A_s\)</td><td>«a mayúscula sub ese»</td><td>Área de la superficie.</td></tr>
+<tr><td class="sym">\(\alpha\)</td><td>«alfa»</td><td>Difusividad térmica, \(k/(\rho c_p)\).</td></tr>
+<tr><td class="sym">\(\rho\)</td><td>«ro»</td><td>Densidad.</td></tr>
+<tr><td class="sym">\(c_p\)</td><td>«ce sub pe»</td><td>Calor específico a presión constante.</td></tr>
+<tr><td class="sym">\(\mathrm{Bi}\)</td><td>«Biot»</td><td>Número de Biot, \(hL_c/k\).</td></tr>
+<tr><td class="sym">\(\tau\)</td><td>«tau»</td><td>Tiempo adimensional (número de Fourier).</td></tr>
+<tr><td class="sym">\(\theta\)</td><td>«theta»</td><td>Diferencia de temperatura, \(T-T_\infty\).</td></tr>
+<tr><td class="sym">\(\Rightarrow\)</td><td>«implica» / «entonces»</td><td>Implica: si pasa lo de la izquierda, pasa lo de la derecha.</td></tr>
+<tr><td class="sym">\(\ln\)</td><td>«logaritmo neperiano»</td><td>Logaritmo neperiano (base \(e\)).</td></tr>
+</tbody></table></div>
+<p class="nota-ir"><a href="notacion.html#n-05">Notación de toda la asignatura →</a></p></div></details>
+
 <details class="fold"><summary>Explicación desde cero <small>para empezar el tema</small></summary><div class="fold-in"><div class="zero"><p class="ft">Desde cero</p><p class="obj"><b>Objetivo:</b> decidir si vale el modelo de sistemas concentrados con el número de Biot, aplicar la solución de un término y leer los gráficos de Heisler.</p><ul>
 <li>El <b>número de Biot</b> compara la resistencia a conducir dentro del cuerpo con la resistencia a convectar en la superficie: \(Bi=hL_c/k\).</li>
 <li>Si \(Bi\le0{,}1\), el cuerpo está prácticamente <b>a temperatura uniforme</b> en cada instante y basta con el modelo de <b>sistemas concentrados</b>: una exponencial y se acabó.</li>
